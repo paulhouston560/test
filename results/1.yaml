@@ -1,38 +1,32 @@
 mode: rule
 tcp-concurrent: true
 proxies:
-- client-fingerprint: chrome
-  name: 新线路-01｜网页已验证
-  port: 8443
-  reality-opts:
-    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-    short-id: 4ad2e4e660550e43
-  server: 156.229.167.109
-  servername: github.githubassets.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
-- alpn:
-  - h3
-  down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_2|1.6MB/s|YT-RU|GPT⁺-DE|NF-GB
-  obfs: ''
-  obfs-password: ''
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.190
-  skip-cert-verify: false
-  sni: mother-earth.fyi
-  type: hysteria2
-  up: ''
 - cipher: aes-256-gcm
   name: 🇮🇹IT_6|667KB/s|YT-US|GPT⁺-IT|NF-IT
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_3|811KB/s|YT-CN|GPT⁺-KR|NF-SG
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  port: 28014
+  server: waic.pro.main.sys-metric-report.com
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹IT_1|1.4MB/s|YT-US|GPT⁺-IT|NF-IT
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -42,7 +36,7 @@ proxies:
 - client-fingerprint: edge
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: 🇺🇸US_1|555KB/s|YT-US|GPT⁺-US|NF-US
+  name: 🇺🇸US_1|185KB/s|YT-US|GPT⁺-US|NF-US
   network: grpc
   port: 443
   reality-opts:
@@ -55,89 +49,35 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_9|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_4|975KB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  server: 196.196.149.80
-  servername: 7aa271t.es1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_8|1.2MB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇮🇹IT_3|877KB/s|YT-RU|GPT⁺-IT|NF-IT
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_2|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
-- alpn:
-  - h2
-  client-fingerprint: safari
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇪🇪EE_2|262KB/s|YT-RU|GPT⁺-EE|NF-NL
-  network: tcp
-  port: '8443'
-  server: one.alpheratzz.org
-  servername: api-6b04608f.adhil.uk
+- client-fingerprint: chrome
+  name: 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
   tls: true
   type: vless
   udp: true
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  xudp: true
-- name: 🇺🇸US_8|220KB/s|YT-US|GPT⁺-US|NF-US
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.114.114
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪DE_15|653KB/s|YT-RU|GPT⁺-DE|NF-DE
+  obfs: ''
+  obfs-password: ''
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  port: '443'
+  server: 135.126.21.107
   skip-cert-verify: false
-  sni: learn.findconnectwithemployersandbuildprofessionalnetwork.com
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
+  sni: de2-balance.rezproffx.ru
+  type: hysteria2
+  up: ''
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
@@ -154,27 +94,48 @@ proxies:
   udp: true
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇪🇸ES_4|143KB/s|GPT⁺-ES|NF-US
-  network: tcp
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪DE_16|203KB/s|YT-RU|GPT⁺-DE|NF-DE
+  obfs: ''
+  obfs-password: ''
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: '443'
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  server: 196.199.122.2
-  servername: 7aa271t.es1.h1clayd.click
+  server: 135.126.21.106
+  skip-cert-verify: false
+  sni: de1-balance.rezproffx.ru
+  type: hysteria2
+  up: ''
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_5|116KB/s|YT-CN|GPT⁺-JP|NF-SG
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  port: '28014'
+  server: 143.20.71.68
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇷FR_1|75KB/s|GPT⁺-FR|NF-BE
+  network: ws
+  port: '443'
+  server: 108.158.198.2
+  servername: dkfsoyk9ju2as.cloudfront.net
   tls: true
   type: vless
   udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  ws-opts:
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/52.0.2743.116 Safari/537.36
+    path: /
   xudp: true
 - client-fingerprint: ios
-  encryption: none
   flow: xtls-rprx-vision
-  name: 🇩🇪DE_14|221KB/s|YT-US|GPT⁺-DE|NF-DE
-  network: tcp
-  port: '19482'
+  name: 🇩🇪DE_3|84KB/s|GPT-DE|NF-DE
+  port: 19482
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
@@ -184,22 +145,81 @@ proxies:
   type: vless
   udp: true
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_9|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_4|975KB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_8|1.2MB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_2|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: livestreamcontent
+  name: 🇹🇭TH_1|502KB/s|YT-VN|GPT⁺-TH|NF-TH
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: b8abb26d3cfadcfb
+  server: 195.58.46.231
+  servername: node43.lmdscdn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
   xudp: true
 - client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: livestreamcontent
+  name: 🇪🇸ES_2|560KB/s|GPT⁺-ES|NF-DE
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
+  server: 194.58.60.228
+  servername: node43.lmdscdn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: ❓Other_1|111KB/s|GPT⁺-ES|NF-US
-  port: 443
+  name: 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
+  network: tcp
+  port: '443'
   reality-opts:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: 42426c882c5fcd41
-  server: 196.196.149.81
+  server: 196.196.149.80
   servername: 7aa271t.es1.h1clayd.click
-  skip-cert-verify: false
-  sni: 7aa271t.es1.h1clayd.click
   tls: true
   type: vless
   udp: true
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   name: ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
@@ -215,32 +235,162 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   xudp: true
-- client-fingerprint: chrome
-  name: 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: 🇳🇱NL_3|164KB/s|YT-RU|GPT-NL|NF-DE
+  network: grpc
   port: 443
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  server: 196.196.148.85
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 196.245.52.183
+  servername: 15b171g.nl7.h1clayd.click
   tls: true
   type: vless
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇺🇸US_3|325KB/s|YT-US|GPT⁺-US|NF-US
-  network: tcp
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|224KB/s|GPT⁺-DE|NF-HU
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: '443'
+  server: 47.254.128.109
+  type: ss
+  udp: true
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK_3|213KB/s|YT-HK|NF-HK
+  network: tcp
+  port: '54075'
   reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-  server: 196.245.52.187
-  servername: 04535dt.us8.h1clayd.click
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_1|64KB/s|YT-US|GPT⁺-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 77.232.140.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_2|170KB/s|YT-US|GPT⁺-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 188.42.145.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_3|219KB/s|GPT⁺-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 45.128.76.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_4|121KB/s|GPT-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 77.37.33.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_6|70KB/s|GPT⁺-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 185.207.199.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_7|73KB/s|YT-US|GPT⁺-SG|NF-SG
+  network: ws
+  port: '8443'
+  server: 185.18.250.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: speed.dulacloud.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.76 Safari/537.36
+    max-early-data: 2560
+    path: /dula?Telegram-WangCai2
   xudp: true
 - client-fingerprint: firefox
   encryption: none
@@ -259,42 +409,6 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   xudp: true
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_1|732KB/s|YT-RU|GPT⁺-DE|NF-FI
-  obfs: ''
-  obfs-password: ''
-  password: 030e421e-9317-4cb8-8fbe-a07a565ad3db
-  port: '443'
-  server: 4f070970.con.metricdraft.tech
-  skip-cert-verify: false
-  sni: 4f070970.con.metricdraft.tech
-  type: hysteria2
-  up: ''
-- client-fingerprint: firefox
-  name: 🇸🇬SG_1|104KB/s|YT-SG|GPT⁺-SG|NF-SG
-  network: ws
-  port: 8444
-  server: 213.183.45.23
-  servername: media.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- client-fingerprint: firefox
-  name: 🇯🇵JP_1|152KB/s|YT-JP|GPT⁺-JP|NF-JP
-  network: ws
-  port: 8463
-  server: 213.183.41.31
-  servername: share.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 5b79e8a94241
@@ -311,210 +425,6 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 2e7d5cf6a7e50c564bfddf62c87e02e1
-  name: 🇳🇱NL_14|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  network: grpc
-  port: '443'
-  server: 98.98.132.110
-  servername: a1116.afl7t8f.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e2f43a75-e683-4d09-96e8-3ad1f2e57100
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-  name: 🇳🇱NL_15|105KB/s|GPT⁺-NL|NF-DE
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  server: 13.141.37.243
-  servername: 717252g.nl8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-  name: ❓Other_3|160KB/s|GPT⁺-NL|NF-DE
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  server: 13.141.37.245
-  servername: 717252g.nl8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 50a5f706c8ea4433838a207d435fbf031b008a9a
-  name: 🇳🇱NL_16|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  network: grpc
-  port: 443
-  server: 51.194.118.38
-  servername: a1259.ve8nzuk.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7ff1e7e1-2b5a-4e53-ae77-1516f9eb7754
-- name: 🇺🇸US_16|1.7MB/s|YT-RU|GPT⁺-US|NF-US
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf:np2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM
-  port: 14443
-  server: 194.87.224.137
-  sni: n37.neproxy.net
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇵🇱PL_1|181KB/s|YT-PL|GPT⁺-PL|NF-PL
-  network: ws
-  port: 443
-  server: devcdn.icu
-  servername: devcdn.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  ws-opts:
-    headers:
-      Host: devcdn.icu
-    path: /edge/chunk/b2265efffa29/
-- name: 🇰🇿KZ_1|1.6MB/s|YT-KZ|GPT⁺-KZ|NF-KZ
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf:np2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM
-  port: 15443
-  server: 194.87.224.137
-  sni: n9.neproxy.net
-  type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_3|811KB/s|YT-CN|GPT⁺-KR|NF-SG
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  port: 28014
-  server: waic.pro.main.sys-metric-report.com
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🇳🇱NL_14|255KB/s|YT-RU|GPT-NL|NF-HU
-  network: ws
-  port: '8443'
-  server: xinnusvpn.duckdns.org
-  servername: xinnusvpn.duckdns.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  ws-opts:
-    headers:
-      Host: xinnusvpn.duckdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.87 Safari/537.36
-    path: /wsnl
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision-udp443
-  name: 🇫🇮FI_3|222KB/s|YT-FI|GPT⁺-FI|NF-PL
-  network: tcp
-  port: '443'
-  server: mail1.besttotaldns.com
-  servername: mail1.besttotaldns.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇦🇪AE_1|186KB/s|YT-AE|GPT⁺-AE|NF-AE
-  network: ws
-  port: 8459
-  server: 213.183.41.31
-  servername: photos.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- client-fingerprint: firefox
-  name: 🇫🇷FR_1|199KB/s|GPT⁺-FR|NF-FR
-  network: ws
-  port: 8454
-  server: 213.183.45.23
-  servername: store.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- client-fingerprint: chrome
-  name: 🇳🇱NL_8|149KB/s|YT-NL|GPT⁺|NF-NL
-  network: ws
-  port: '443'
-  server: 104.21.13.229
-  servername: 789156.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  ws-opts:
-    headers:
-      Host: 789156.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_8|571KB/s|YT-DE|GPT⁺-DE|NF-DE
-  network: ws
-  port: '443'
-  server: 172.67.72.129
-  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇳🇱NL_18|159KB/s|YT-EG|GPT⁺-DE|NF-NL
-  network: ws
-  password: vP!XvZBNdw.e*ddSgmH!
-  port: 2096
-  server: 188.114.96.3
-  skip-cert-verify: false
-  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.99 Safari/537.36
-    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
 proxy-groups:
 - name: PROXY
   type: select
@@ -536,35 +446,19 @@ proxy-groups:
   - 🇮🇹IT_1|1.4MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_9|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_4|975KB/s|YT-US|GPT⁺-IT|NF-IT
+  - 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
+  - 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_8|1.2MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_3|877KB/s|YT-RU|GPT⁺-IT|NF-IT
-  - 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_2|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
-  - 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
-  - 🇩🇪DE_2|1.6MB/s|YT-RU|GPT⁺-DE|NF-GB
-  - 🇺🇸US_1|555KB/s|YT-US|GPT⁺-US|NF-US
-  - 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
-  - 🇪🇪EE_2|262KB/s|YT-RU|GPT⁺-EE|NF-NL
-  - 🇺🇸US_8|220KB/s|YT-US|GPT⁺-US|NF-US
-  - 🇮🇱IL_1|1.2MB/s|YT-IL|GPT⁺-IL|NF-DE
-  - 🇪🇸ES_4|143KB/s|GPT⁺-ES|NF-US
-  - ❓Other_1|111KB/s|GPT⁺-ES|NF-US
-  - ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
   - 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇺🇸US_3|325KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇮🇱IL_1|1.2MB/s|YT-IL|GPT⁺-IL|NF-DE
+  - ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇩🇪DE_15|653KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
   - 🇳🇱NL_7|160KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇸🇬SG_1|104KB/s|YT-SG|GPT⁺-SG|NF-SG
-  - 🇯🇵JP_1|152KB/s|YT-JP|GPT⁺-JP|NF-JP
-  - 🇳🇱NL_10|486KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇳🇱NL_14|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  - 🇳🇱NL_15|105KB/s|GPT⁺-NL|NF-DE
-  - ❓Other_3|160KB/s|GPT⁺-NL|NF-DE
-  - 🇳🇱NL_16|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  - 🇺🇸US_16|1.7MB/s|YT-RU|GPT⁺-US|NF-US
-  - 🇵🇱PL_1|181KB/s|YT-PL|GPT⁺-PL|NF-PL
-  - 🇦🇪AE_1|186KB/s|YT-AE|GPT⁺-AE|NF-AE
-  - 🇩🇪DE_1|732KB/s|YT-RU|GPT⁺-DE|NF-FI
-  - 🇫🇷FR_1|199KB/s|GPT⁺-FR|NF-FR
+  - 🇪🇸ES_2|560KB/s|GPT⁺-ES|NF-DE
+  - 🇩🇪DE_16|203KB/s|YT-RU|GPT⁺-DE|NF-DE
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -579,11 +473,19 @@ proxy-groups:
   - 🇮🇹IT_1|1.4MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_9|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_4|975KB/s|YT-US|GPT⁺-IT|NF-IT
+  - 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
+  - 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_8|1.2MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_3|877KB/s|YT-RU|GPT⁺-IT|NF-IT
-  - 🇮🇹IT_7|814KB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_2|1.0MB/s|YT-US|GPT⁺-IT|NF-IT
-  - 🇮🇹IT_5|921KB/s|YT-US|GPT⁺-IT|NF-IT
+  - 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇮🇱IL_1|1.2MB/s|YT-IL|GPT⁺-IL|NF-DE
+  - ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇩🇪DE_15|653KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
+  - 🇳🇱NL_7|160KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇪🇸ES_2|560KB/s|GPT⁺-ES|NF-DE
+  - 🇩🇪DE_16|203KB/s|YT-RU|GPT⁺-DE|NF-DE
 - name: AI
   type: select
   proxies:
@@ -623,39 +525,30 @@ proxy-groups:
 - name: NEW-WEB
   type: select
   proxies:
-  - 新线路-01｜网页已验证
-  - 🇩🇪DE_2|1.6MB/s|YT-RU|GPT⁺-DE|NF-GB
-  - 🇺🇸US_1|555KB/s|YT-US|GPT⁺-US|NF-US
-  - 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
-  - 🇪🇪EE_2|262KB/s|YT-RU|GPT⁺-EE|NF-NL
-  - 🇺🇸US_8|220KB/s|YT-US|GPT⁺-US|NF-US
-  - 🇮🇱IL_1|1.2MB/s|YT-IL|GPT⁺-IL|NF-DE
-  - 🇪🇸ES_4|143KB/s|GPT⁺-ES|NF-US
-  - 🇩🇪DE_14|221KB/s|YT-US|GPT⁺-DE|NF-DE
-  - ❓Other_1|111KB/s|GPT⁺-ES|NF-US
-  - ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇺🇸US_3|325KB/s|YT-US|GPT⁺-US|NF-US
-  - 🇳🇱NL_7|160KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇩🇪DE_1|732KB/s|YT-RU|GPT⁺-DE|NF-FI
-  - 🇸🇬SG_1|104KB/s|YT-SG|GPT⁺-SG|NF-SG
-  - 🇯🇵JP_1|152KB/s|YT-JP|GPT⁺-JP|NF-JP
-  - 🇳🇱NL_10|486KB/s|YT-RU|GPT-NL|NF-DE
-  - 🇳🇱NL_14|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  - 🇳🇱NL_15|105KB/s|GPT⁺-NL|NF-DE
-  - ❓Other_3|160KB/s|GPT⁺-NL|NF-DE
-  - 🇳🇱NL_16|1.4MB/s|YT-NL|GPT⁺-NL|NF-NL
-  - 🇺🇸US_16|1.7MB/s|YT-RU|GPT⁺-US|NF-US
-  - 🇵🇱PL_1|181KB/s|YT-PL|GPT⁺-PL|NF-PL
-  - 🇰🇿KZ_1|1.6MB/s|YT-KZ|GPT⁺-KZ|NF-KZ
   - 🇭🇰HK_3|811KB/s|YT-CN|GPT⁺-KR|NF-SG
-  - 🇳🇱NL_14|255KB/s|YT-RU|GPT-NL|NF-HU
-  - 🇫🇮FI_3|222KB/s|YT-FI|GPT⁺-FI|NF-PL
-  - 🇦🇪AE_1|186KB/s|YT-AE|GPT⁺-AE|NF-AE
-  - 🇫🇷FR_1|199KB/s|GPT⁺-FR|NF-FR
-  - 🇳🇱NL_8|149KB/s|YT-NL|GPT⁺|NF-NL
-  - 🇩🇪DE_8|571KB/s|YT-DE|GPT⁺-DE|NF-DE
-  - 🇳🇱NL_18|159KB/s|YT-EG|GPT⁺-DE|NF-NL
+  - 🇺🇸US_1|185KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇳🇱NL_5|152KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇩🇪DE_15|653KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇮🇱IL_1|1.2MB/s|YT-IL|GPT⁺-IL|NF-DE
+  - 🇩🇪DE_16|203KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇭🇰HK_5|116KB/s|YT-CN|GPT⁺-JP|NF-SG
+  - 🇫🇷FR_1|75KB/s|GPT⁺-FR|NF-BE
+  - 🇩🇪DE_3|84KB/s|GPT-DE|NF-DE
+  - 🇹🇭TH_1|502KB/s|YT-VN|GPT⁺-TH|NF-TH
+  - 🇪🇸ES_2|560KB/s|GPT⁺-ES|NF-DE
+  - 🇪🇸ES_4|227KB/s|GPT⁺-ES|NF-US
+  - ❓Other_1|154KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇳🇱NL_3|164KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇩🇪DE_2|224KB/s|GPT⁺-DE|NF-HU
+  - 🇭🇰HK_3|213KB/s|YT-HK|NF-HK
+  - 🇸🇬SG_1|64KB/s|YT-US|GPT⁺-SG|NF-SG
+  - 🇸🇬SG_2|170KB/s|YT-US|GPT⁺-SG|NF-SG
+  - 🇸🇬SG_3|219KB/s|GPT⁺-SG|NF-SG
+  - 🇸🇬SG_4|121KB/s|GPT-SG|NF-SG
+  - 🇸🇬SG_6|70KB/s|GPT⁺-SG|NF-SG
+  - 🇸🇬SG_7|73KB/s|YT-US|GPT⁺-SG|NF-SG
+  - 🇳🇱NL_7|160KB/s|YT-RU|GPT-NL|NF-DE
+  - 🇳🇱NL_10|486KB/s|YT-RU|GPT-NL|NF-DE
 rule-providers:
   LocalAreaNetwork:
     type: http

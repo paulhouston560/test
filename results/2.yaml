@@ -1,82 +1,12 @@
 proxies:
-    - name: "\U0001F1F1\U0001F1FBLV_1|168KB/s|R002-260618"
-      port: 443
-      server: 109.248.149.34
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_1|184KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.96
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_2|193KB/s|R002-260618"
-      port: 443
-      server: 38.28.193.188
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_1|132KB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 84.233.178.33
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F9\U0001F1EDTH_1|388KB/s"
-      password: YlRoWvE0dL_cUqS94wPeKnA4
-      port: 62000
-      server: 87.84.49.245
-      type: socks5
-      username: ks878449260d
-    - name: "\U0001F1F1\U0001F1FBLV_2|136KB/s|R002-260618"
-      password: None
-      port: 443
-      server: 109.248.147.66
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F9\U0001F1FCTW_1|461KB/s"
+    - name: "\U0001F1F9\U0001F1FCTW_1|613KB/s"
       password: 2902c46c8493
       port: 443
       server: er8u54dh.df6h451rh.xin
       skip-cert-verify: true
       sni: px.ads.linkedin.com
       type: anytls
-    - name: "\U0001F1EC\U0001F1E7GB_2|146KB/s"
-      port: 443
-      server: 212.102.63.31
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - alpn:
-        - h3
-      auth: 57beeeb0-03fc-4fc9-94da-7604488a7134
-      down: 200
-      name: "\U0001F1E9\U0001F1EADE_1|1.8MB/s"
-      obfs: salamander
-      obfs-password: pz7lyeav76a5wqzb
-      password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-      port: 40120
-      server: dga1de.mateflora.com
-      skip-cert-verify: true
-      sni: psstatic.cdn.bcebos.com
-      type: hysteria2
-      udp: true
-      up: 100
-    - name: "\U0001F1ED\U0001F1F0HK_1|373KB/s"
+    - name: "\U0001F1ED\U0001F1F0HK_1|956KB/s"
       password: 2902c46c8493
       port: 443
       server: ibsdsf.df6h451rh.xin
@@ -84,80 +14,7 @@ proxies:
       sni: docs.microsoft.com
       type: anytls
       udp: true
-    - name: "\U0001F1EF\U0001F1F5JP_1|276KB/s"
-      password: czxPueuXQB1wUfMU
-      port: 36835
-      server: 45.192.203.110
-      skip-cert-verify: true
-      sni: www.bing.com
-      type: anytls
-      udp: true
-    - alpn:
-        - h3
-      auth: 57beeeb0-03fc-4fc9-94da-7604488a7134
-      down: 200
-      name: "\U0001F1F8\U0001F1ECSG_1|1.9MB/s"
-      obfs: salamander
-      obfs-password: sj1awrdwnn5lbuno
-      password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-      port: 443
-      server: bgsg2.hikigo.com
-      skip-cert-verify: true
-      sni: bgsg2.hikigo.com
-      type: hysteria2
-      udp: true
-      up: 100
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_1|297KB/s"
-      port: 443
-      reality-opts:
-        public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-        short-id: 8d0d0679f42ffd98
-      server: 136.148.208.221
-      servername: 8a2e72t.nl20.h1clayd.shop
-      skip-cert-verify: false
-      sni: 8a2e72t.nl20.h1clayd.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    - client-fingerprint: edge
-      grpc-opts:
-        grpc-service-name: 99f2107b03f8
-      name: "\U0001F1FA\U0001F1F8US_3|185KB/s"
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-        short-id: bd8f712209a9c283
-      server: 162.35.101.177
-      servername: 0592efg.us8.h1clayd.click
-      skip-cert-verify: false
-      sni: 0592efg.us8.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    - name: "\U0001F1FA\U0001F1F8US_4|231KB/s|R002-260618"
-      port: 443
-      server: 149.22.88.65
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_2|794KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 84.17.47.126
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1E8\U0001F1EDCH_1|1.7MB/s"
+    - name: "\U0001F1E8\U0001F1EDCH_1|176KB/s"
       password: ""
       port: 9443
       server: 149.88.27.46
@@ -166,15 +23,7 @@ proxies:
       type: http
       udp: true
       username: ""
-    - name: "\U0001F1E9\U0001F1EADE_2|555KB/s|R002-260618"
-      port: 9002
-      server: 158.173.154.2
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E8\U0001F1EDCH_2|288KB/s|P002-260618"
+    - name: "\U0001F1E8\U0001F1EDCH_2|199KB/s|P002-260618"
       password: None
       port: 9443
       server: 37.120.213.210
@@ -183,2449 +32,241 @@ proxies:
       tls: true
       type: http
       udp: true
-    - name: "\U0001F1EE\U0001F1EAIE_1|350KB/s|R002-260618"
-      port: 9443
-      server: 149.88.96.12
+    - auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      name: "\U0001F1E9\U0001F1EADE_1|398KB/s"
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: 13337
+      server: uk-tube-01.stre4m.net
       skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1F0DK_1|303KB/s|R002-260618"
-      port: 443
-      server: 185.245.84.50
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_1|149KB/s"
-      port: 9002
-      server: 193.176.84.35
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_3|842KB/s|R002-260618"
-      port: 9443
-      server: 84.17.50.214
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E8\U0001F1E6CA_1|239KB/s|K001-260618"
-      password: None
-      port: 9443
-      server: 23.169.224.34
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F3\U0001F1F4NO_1|716KB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 146.70.170.210
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E7\U0001F1ECBG_1|269KB/s|R002-260618"
-      port: 443
-      server: 185.94.192.210
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_2|1.4MB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 169.150.199.1
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F5\U0001F1F1PL_1|289KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 37.120.156.18
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EB\U0001F1F7FR_1|731KB/s|R002-260618"
-      password: "null"
-      port: 6103
-      server: 87.98.174.157
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_5|492KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_6|208KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.84
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EA\U0001F1F8ES_1|486KB/s|R002-260618"
-      port: 443
-      server: 82.102.17.178
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_7|182KB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.218
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_3|345KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.40
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - alterId: 0
-      cipher: auto
-      http-opts:
-        method: GET
-        path:
-            - /QQqun-737805443
-      name: "\U0001F1FA\U0001F1F8US_8|619KB/s"
-      network: http
-      port: 52080
-      server: 107.174.133.115
-      skip-cert-verify: false
+      sni: mother-earth.fyi
       tls: false
-      type: vmess
-      uuid: e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_9|1.1MB/s"
-      password: dongtaiwang.com
-      port: 11008
-      server: 38.6.222.132
-      servername: bing.com
-      skip-cert-verify: true
-      sni: bing.com
-      tls: true
-      type: hysteria
-      up: "11"
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_10|1.2MB/s"
-      password: dongtaiwang.com
-      port: 11008
-      server: 38.6.222.131
-      servername: bing.com
-      skip-cert-verify: true
-      sni: bing.com
-      tls: true
-      type: hysteria
-      up: "11"
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1EB\U0001F1F7FR_2|1.6MB/s"
-      password: dongtaiwang.com
-      port: 24667
-      server: 62.210.124.132
-      servername: bing.com
-      skip-cert-verify: true
-      sni: bing.com
-      tls: true
-      type: hysteria
-      up: "11"
-    - name: "\U0001F1F3\U0001F1F1NL_3|208KB/s"
-      port: 23856
-      server: 51.159.225.196
-      skip-cert-verify: true
-      tls: true
-      type: http
+      type: hysteria2
+    - name: "\U0001F1E9\U0001F1EADE_2|498KB/s"
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: 13337
+      server: uk-tube-01.stre4m.net
+      servername: mother-earth.fyi
+      skip-cert-verify: false
+      sni: mother-earth.fyi
+      type: hysteria2
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_3|2.1MB/s|R002-260618"
-      port: 9002
-      server: 158.173.154.3
+    - name: "\U0001F1F8\U0001F1EASE_1|136KB/s|R002-260618"
+      port: 443
+      server: 146.70.242.146
       skip-cert-verify: true
       sub_tag: R002-260618
       tls: true
       type: http
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_4|961KB/s|K001-260618"
+    - name: "\U0001F1F2\U0001F1FEMY_1|203KB/s|K001-260618"
       password: None
-      port: 9002
-      server: 158.173.154.3
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_5|1.1MB/s"
-      password: "null"
-      port: 9002
-      server: 158.173.154.1
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_4|656KB/s|P002-260618"
-      password: None
-      port: 23856
-      server: 51.159.225.196
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_5|1.2MB/s|R002-260618"
-      port: 443
-      server: 185.246.153.42
-      skip-cert-verify: true
-      sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_11|428KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.216
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_4|303KB/s"
-      port: 9002
-      server: 193.176.84.24
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_12|1.9MB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.216
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_13|172KB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_6|885KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 84.17.47.150
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_14|1.1MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_15|166KB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.218
-      skip-cert-verify: true
-      sni: 138.199.35.218
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_7|832KB/s"
-      password: "null"
-      port: 9002
-      server: 84.17.47.123
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_5|196KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.34
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_8|705KB/s"
-      password: "null"
-      port: 9002
-      server: 84.17.47.146
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_6|2.1MB/s"
-      password: ""
-      port: 9002
-      server: 193.176.84.26
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_16|200KB/s|P002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.211
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_17|137KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_9|1.6MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 84.17.47.125
-      skip-cert-verify: true
-      sni: 84.17.47.125
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1EF\U0001F1F5JP_2|355KB/s"
-      password: ""
-      port: 443
-      server: fan.571589.xyz
-      skip-cert-verify: true
-      sni: fan.571589.xyz
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_18|389KB/s|P002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.218
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_10|265KB/s|R002-260618"
-      password: None
-      port: 9002
-      server: 84.17.47.148
-      skip-cert-verify: true
-      sni: 84.17.47.148
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_11|392KB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.150
-      skip-cert-verify: true
-      sni: 84.17.47.150
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_12|769KB/s"
-      password: ""
-      port: 9002
-      server: 84.17.47.147
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F5\U0001F1F1PL_2|149KB/s|R002-260618"
-      port: 443
-      server: 151.115.54.133
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_19|221KB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.204
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_13|754KB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.126
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_20|1.5MB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.211
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_21|234KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.211
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_22|303KB/s|K001-260618"
-      password: None
-      port: 443
-      server: 162.244.227.36
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_23|1.1MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.204
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_6|650KB/s"
-      password: ""
-      port: 443
-      server: 37.203.35.27
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_14|1.2MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 84.17.47.126
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_15|435KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 84.17.47.146
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_24|1.4MB/s"
-      password: "null"
-      port: 443
-      server: 129.153.93.183
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1EC\U0001F1F7GR_1|532KB/s"
-      password: ""
-      port: 443
-      server: 149.22.85.78
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_16|212KB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.149
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_17|575KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 84.17.47.147
-      skip-cert-verify: true
-      sni: 84.17.47.147
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_7|1.1MB/s"
-      port: 9002
-      server: 193.176.84.34
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1F3\U0001F1F1NL_18|536KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 84.17.47.149
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_25|1.5MB/s|R002-260618"
-      password: exaxgqkKkd0TAMrCxeonWg==
-      port: 443
-      server: usgp1-cdn-route.couldflare-cdn.com
-      sni: usgp1-cdn-route.couldflare-cdn.com
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: mrwdfNTD8M79LCukCieldrqZWqs=
-      x-toolall-mihomo: true
-    - name: "\U0001F1EE\U0001F1F1IL_1|671KB/s|R002-260618"
-      port: 443
-      server: 62.90.77.30
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EE\U0001F1F1IL_2|435KB/s|K001-260618"
-      password: None
-      port: 443
-      server: 62.90.77.30
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1FDMX_1|422KB/s"
-      password: KsPAxZGn
-      port: 42000
-      server: 94.194.166.52
-      type: socks5
-      username: userLRgK
-    - name: "\U0001F1FA\U0001F1F8US_26|145KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.16
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_27|147KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.72
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EA\U0001F1F8ES_2|1.8MB/s"
-      port: 443
-      server: 130.195.250.18
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1FA\U0001F1F8US_28|574KB/s|R002-260618"
-      password: 75bPoRcB
-      port: 62000
-      server: 216.132.114.27
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: JzufiJ62
-      x-toolall-mihomo: true
-    - name: "\U0001F1EF\U0001F1F5JP_3|361KB/s"
-      port: 443
-      server: fan.571589.xyz
-      tls: true
-      type: http
-    - name: "\U0001F1F1\U0001F1FBLV_3|513KB/s"
-      port: 443
-      server: 185.219.159.16
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1F7\U0001F1F4RO_8|777KB/s"
-      port: 9002
-      server: 193.176.84.26
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-    - name: "\U0001F1F2\U0001F1FDMX_2|227KB/s|R002-260618"
-      password: lcFa8dTH
-      port: 62000
-      server: 94.194.165.96
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: QyVdo5ks
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F8RS_1|402KB/s|K001-260618"
-      password: None
-      port: 443
-      server: 146.70.221.18
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1FDMX_3|632KB/s"
-      password: VvUAFi2E
-      port: 62000
-      server: 72.57.228.30
-      type: socks5
-      username: UBXich0K
-    - name: "\U0001F1E8\U0001F1E6CA_2|1.6MB/s|P002-260618"
       port: 9443
-      server: 198.44.142.27
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1FDMX_4|1017KB/s|P002-260618"
-      password: sZnD8GTz
-      port: 42000
-      server: 144.225.47.158
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      type: socks5
-      udp: true
-      username: DJy1T0dt
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_29|179KB/s|R002-260618"
-      port: 443
-      server: fan.365747.xyz
-      skip-cert-verify: true
-      sni: fan.365747.xyz
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1FDMX_5|425KB/s"
-      password: sZnD8GTz
-      port: 42000
-      server: 144.225.47.106
-      type: socks5
-      username: DJy1T0dt
-    - name: "\U0001F1FA\U0001F1F8US_30|1.9MB/s|K001-260618"
-      password: None
-      port: 443
-      server: 12.202.180.118
+      server: 152.233.3.14
       skip-cert-verify: true
       sub_tag: K001-260618
       tls: true
       type: http
       udp: true
       username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F8RS_2|1.7MB/s|R002-260618"
-      port: 443
-      server: 146.70.221.34
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_19|662KB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.123
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_31|128KB/s"
-      port: 443
-      server: 38.28.185.247
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1E9\U0001F1EADE_7|719KB/s|R002-260618"
-      port: 443
-      server: 152.233.20.206
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EC\U0001F1F7GR_2|877KB/s"
-      password: ""
-      port: 443
-      server: 149.22.85.65
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: ❓Other_1|188KB/s
-      port: 9090
-      server: 159.223.41.216
-      type: http
-    - name: "\U0001F1F7\U0001F1F4RO_9|292KB/s"
-      port: 9002
-      server: 193.176.84.24
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1E9\U0001F1EADE_8|217KB/s"
-      password: "null"
-      port: 9002
-      server: 158.173.154.3
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_32|198KB/s|R002-260618"
-      port: 443
-      server: 137.175.77.35
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_10|396KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.32
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1F0MK_1|892KB/s|P002-260618"
-      port: 443
-      server: 185.225.28.50
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - client-fingerprint: edge
-      grpc-opts:
-        grpc-service-name: 99f2107b03f8
-      name: ❓Other_2|223KB/s
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-        short-id: bd8f712209a9c283
-      server: 153.56.230.6
-      servername: 0592efg.us8.h1clayd.click
-      tls: true
-      type: vless
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_33|317KB/s|R002-260618"
-      password: "null"
-      port: 443
-      server: fan.596189.xyz
-      sni: fan.596189.xyz
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_20|1.2MB/s|R002-260618"
-      password: "null"
-      port: 23856
-      server: 51.159.225.196
-      skip-cert-verify: true
-      sni: 51.159.225.196
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_21|1.1MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 84.17.47.125
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E7\U0001F1F7BR_1|980KB/s|R002-260618"
-      port: 443
-      server: 134.65.17.77
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_34|893KB/s"
-      password: ""
-      port: 9443
-      server: 152.233.50.145
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_9|308KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 158.173.154.2
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_10|191KB/s"
-      password: "null"
-      port: 443
-      server: 193.233.75.115
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_2|2.6MB/s"
-      password: YlRoWvE0dL_cUqS94wPeKnA4
-      port: 62000
-      server: 87.84.49.140
-      type: socks5
-      username: ks878449260d
-    - name: "\U0001F1F0\U0001F1F7KR_1|232KB/s"
-      port: 1080
-      server: 183.106.215.208
-      type: socks5
-    - name: "\U0001F1EB\U0001F1F7FR_3|167KB/s|K001-260618"
-      password: Zn5mR7vA
-      port: 42000
-      server: 144.56.22.78
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      type: socks5
-      udp: true
-      username: L8wP3kQx
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_22|1.6MB/s|K001-260618"
-      password: e4b72b531a2d10900519
-      port: 443
-      server: 82.196.9.7
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: testuser1
-      x-toolall-mihomo: true
-    - name: "\U0001F1E8\U0001F1FECY_1|331KB/s|K001-260618"
+    - name: "\U0001F1F5\U0001F1F9PT_1|155KB/s|P002-260618"
       password: None
       port: 443
-      server: 213.207.130.34
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_35|150KB/s|Z001-260618"
-      port: 443
-      server: fan.596189.xyz
-      skip-cert-verify: true
-      sni: fan.596189.xyz
-      sub_tag: Z001-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F1\U0001F1F9LT_1|696KB/s|R002-260618"
-      password: "null"
-      port: 443
-      server: 89.124.11.9
-      skip-cert-verify: true
-      sni: 89.124.11.9
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1E7\U0001F1F7BR_2|448KB/s|R002-260618"
-      password: 0mvrt5jb
-      port: 62000
-      server: 191.7.129.133
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: uwrgfkwg
-      x-toolall-mihomo: true
-    - name: "\U0001F1E7\U0001F1ECBG_2|1.3MB/s|R002-260618"
-      port: 9443
-      server: 169.150.237.1
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_3|247KB/s|R002-260618"
-      password: fAgE2jqK
-      port: 42000
-      server: 151.246.108.69
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: h87527jJ
-      x-toolall-mihomo: true
-    - name: "\U0001F1F2\U0001F1FDMX_6|254KB/s"
-      password: DJy1T0dt
-      port: 42000
-      server: 144.225.47.161
-      type: socks5
-      username: Tek2x6av
-    - name: "\U0001F1F9\U0001F1EDTH_4|334KB/s"
-      password: Ks4Iab43
-      port: 42000
-      server: 82.47.152.151
-      type: socks5
-      username: userLjVB
-    - name: "\U0001F1FA\U0001F1F8US_36|1.8MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.218
+      server: 149.22.86.1
       skip-cert-verify: true
       sub_tag: P002-260618
       tls: true
       type: http
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_37|395KB/s|R002-260618"
+    - name: "\U0001F1FA\U0001F1F8US_1|773KB/s|R002-260618"
       port: 443
-      server: 96.5.129.85
+      server: 172.64.68.89
       skip-cert-verify: true
       sub_tag: R002-260618
       tls: true
       type: http
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_5|549KB/s"
-      password: zdnivBaI
-      port: 62000
-      server: 109.66.136.42
-      type: socks5
-      username: r3ZzP8WW
-    - name: "\U0001F1EE\U0001F1F9IT_1|402KB/s"
-      password: JdFlrZhqHP
-      port: 1080
-      server: 69.16.157.244
-      type: socks5
-      username: ufCobhydz4Wd
-    - name: "\U0001F1EF\U0001F1F5JP_4|2.1MB/s|P002-260618"
-      password: EGJDy5Kg
-      port: 42000
-      server: 103.248.150.50
+    - name: "\U0001F1F8\U0001F1ECSG_1|249KB/s|R002-260618"
+      port: 443
+      server: 156.146.56.97
       skip-cert-verify: true
-      sub_tag: P002-260618
-      type: socks5
+      sub_tag: R002-260618
+      tls: true
+      type: http
       udp: true
-      username: paZFN3JA
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_11|1.4MB/s"
+    - name: "\U0001F1ED\U0001F1F0HK_2|161KB/s|R002-260618"
       password: "null"
-      port: 9002
-      server: 158.173.154.4
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_6|1.7MB/s"
-      password: VAwyJQX0iKMJiyCw5UVK9wGH
-      port: 42000
-      server: 103.14.164.202
-      type: socks5
-      username: route164JIa2CBPxfy
-    - name: "\U0001F1FA\U0001F1F8US_38|255KB/s"
-      port: 8443
-      server: 162.191.87.112
-      skip-cert-verify: true
-      sni: 162.191.87.112
-      tls: true
-      type: http
-    - name: "\U0001F1F9\U0001F1EDTH_7|797KB/s"
-      password: KT5hiU8o
-      port: 42000
-      server: 104.234.70.82
-      type: socks5
-      username: rnt2L4XO
-    - name: "\U0001F1F9\U0001F1EDTH_8|529KB/s"
-      password: mpbK00Pl
-      port: 42000
-      server: 192.204.15.192
-      type: socks5
-      username: X3s3JteD
-    - name: "\U0001F1F9\U0001F1EDTH_9|371KB/s|R002-260618"
-      password: zdnivBaI
-      port: 62000
-      server: 109.66.136.194
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: r3ZzP8WW
-      x-toolall-mihomo: true
-    - name: "\U0001F1F0\U0001F1F7KR_2|2.5MB/s|R002-260618"
-      port: 443
-      server: 152.69.230.221
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F8\U0001F1ECSG_2|2.4MB/s"
-      port: 5555
-      server: 103.248.228.166
-      type: socks5
-    - name: "\U0001F1F8\U0001F1ECSG_3|610KB/s"
-      password: ""
-      port: 9443
-      server: 149.88.99.209
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FB\U0001F1F3VN_1|786KB/s|K001-260618"
-      password: ""
-      port: 8443
-      server: 14.225.71.128
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1ED\U0001F1F0HK_2|150KB/s|R002-260618"
       port: 443
       server: fan.240104.xyz
-      skip-cert-verify: true
       sni: fan.240104.xyz
       sub_tag: R002-260618
       tls: true
       type: http
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_23|718KB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.148
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EE\U0001F1E9ID_1|319KB/s|R002-260618"
-      password: RRWtX6XP
-      port: 62000
-      server: 203.84.138.59
-      sub_tag: R002-260618
-      type: socks5
-      udp: true
-      username: 9tcjLp2W
-      x-toolall-mihomo: true
-    - name: "\U0001F1F5\U0001F1F1PL_3|933KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 151.115.54.133
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_24|679KB/s|P002-260618"
-      password: None
-      port: 9090
-      server: 185.53.129.141
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_25|606KB/s|R002-260618"
-      port: 443
-      server: 51.158.243.91
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_11|683KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.32
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
       username: "null"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_39|1.3MB/s|R002-260618"
-      port: 443
-      server: 24.225.10.211
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_12|663KB/s|R002-260618"
-      port: 443
-      server: 176.94.74.21
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_40|155KB/s|S001-260618"
+    - name: "\U0001F1F8\U0001F1ECSG_2|158KB/s"
       password: ""
-      port: 38182
-      server: 69.55.49.177
+      port: 8443
+      server: 66.42.49.247
       skip-cert-verify: true
-      sub_tag: S001-260618
-      type: socks5
+      tls: true
+      type: http
       udp: true
       username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_12|702KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.26
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_26|2.0MB/s|R002-260618"
-      port: 9002
-      server: 84.17.47.150
+    - name: "\U0001F1E6\U0001F1F1AL_1|183KB/s|R002-260618"
+      port: 443
+      server: 31.171.154.66
       skip-cert-verify: true
       sub_tag: R002-260618
       tls: true
       type: http
       udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_10|203KB/s"
-      password: ao3W5ZML
-      port: "42000"
-      server: 168.222.8.119
+    - name: "\U0001F1E9\U0001F1EADE_3|231KB/s|P002-260618"
+      password: None
+      port: 9443
+      server: 87.249.132.97
       skip-cert-verify: true
-      type: socks5
-      username: JPjarpW3
-    - name: "\U0001F1FA\U0001F1F8US_41|1.6MB/s"
-      password: test123
-      port: "1080"
-      server: 104.168.249.36
+      sub_tag: P002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_1|205KB/s|R002-260618"
+      port: 9443
+      server: 149.36.51.161
       skip-cert-verify: true
-      type: socks5
-      username: test123
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1E7\U0001F1ECBG_3|246KB/s"
-      network: xhttp
-      port: "8443"
-      server: plaindune.com
-      servername: plaindune.com
+      sub_tag: R002-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 37af0181-5598-4aad-a040-d926bcb65757
-      xhttp-opts:
-        host: plaindune.com
-        mode: auto
-        path: /api/v1/upload
-      xudp: true
-    - name: "\U0001F1F2\U0001F1FDMX_7|265KB/s"
-      password: VvUAFi2E
-      port: "62000"
-      server: 72.57.228.87
+    - name: "\U0001F1EE\U0001F1F9IT_1|179KB/s|P002-260618"
+      password: None
+      port: 443
+      server: 185.183.105.146
       skip-cert-verify: true
-      type: socks5
-      username: UBXich0K
-    - name: "\U0001F1F9\U0001F1EDTH_11|2.2MB/s"
-      password: YlRoWvE0dL_cUqS94wPeKnA4
-      port: "62000"
-      server: 87.84.49.206
+      sub_tag: P002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EE\U0001F1E9ID_1|196KB/s|R002-260618"
+      port: 443
+      server: 103.86.117.202
       skip-cert-verify: true
-      type: socks5
-      username: ks878449260d
-    - client-fingerprint: chrome
-      encryption: none
-      grpc-opts:
-        grpc-service-name: 7d5abcd7d8a1
-      name: "\U0001F1F3\U0001F1F1NL_27|245KB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-        short-id: 6d289ff0f47c0aac
-      server: 961ec0g.nl13.h1clayd.click
-      servername: 961ec0g.nl13.h1clayd.click
+      sub_tag: R002-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      xudp: true
-    - name: "\U0001F1F9\U0001F1EDTH_12|2.4MB/s"
-      password: wj2sNvDu
-      port: "62000"
-      server: 45.201.39.74
+    - name: "\U0001F1FA\U0001F1F8US_2|135KB/s|R002-260618"
+      port: 443
+      server: 167.88.60.242
       skip-cert-verify: true
-      type: socks5
-      username: y2stTQnf
-    - name: "\U0001F1F8\U0001F1ECSG_4|400KB/s"
-      password: c0a34a
-      port: "62000"
-      server: 66.80.2.252
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_3|160KB/s|K001-260618"
+      password: None
+      port: 9443
+      server: 198.44.138.27
       skip-cert-verify: true
-      type: socks5
-      username: usereb7d
-    - encryption: none
-      http-opts:
-        headers:
-            Host:
-                - fast.com
-        path:
-            - /
-      name: "\U0001F1EC\U0001F1E7GB_4|757KB/s"
-      network: http
-      port: "443"
-      server: 167.99.203.0
-      type: vless
-      udp: true
-      uuid: 40992c2a-513e-4837-9594-23411fd42afd
-      xudp: true
-    - client-fingerprint: firefox
-      encryption: none
-      name: "\U0001F1E9\U0001F1EADE_13|376KB/s"
-      network: ws
-      port: "443"
-      server: 31.77.142.19
-      servername: calendarbaseline.lucheeebezlimitnoekino.stream
+      sub_tag: K001-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 58e22afd-bf74-4736-984d-63a8ca03d7f0
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.79 Safari/537.36
-        path: /media/ws/
-      xudp: true
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: v4-clequinix-globalinetforallalwaysandneverbanyoubelieveme-com
-      name: "\U0001F1E9\U0001F1EADE_14|2.0MB/s"
-      network: grpc
-      port: "443"
-      server: 109.248.17.252
-      servername: v4.clequinix.globalinetforallalwaysandneverbanyoubelieveme.com
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_4|199KB/s|R002-260618"
+      port: 443
+      server: 149.36.50.157
+      skip-cert-verify: true
+      sub_tag: R002-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 9000a7f3-df2a-49a8-ae56-3e7777bd32f7
-      xudp: true
-    - client-fingerprint: edge
-      grpc-opts:
-        grpc-service-name: 7d5abcd7d8a1
-      name: "\U0001F1F3\U0001F1F1NL_28|816KB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-        short-id: 6d289ff0f47c0aac
-      server: 45.9.120.53
-      servername: 961ec0g.nl13.h1clayd.click
+    - name: "\U0001F1EA\U0001F1EAEE_1|212KB/s|K001-260618"
+      password: None
+      port: 9443
+      server: 192.159.101.174
+      skip-cert-verify: true
+      sub_tag: K001-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      xudp: true
-    - client-fingerprint: firefox
-      encryption: none
-      grpc-opts:
-        grpc-service-name: 5b79e8a94241
-      name: "\U0001F1F3\U0001F1F1NL_29|288KB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-        short-id: 50a749f0eccb628c
-      server: 79.182.39.135
-      servername: 15b171g.nl7.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      xudp: true
+      username: ""
+    - name: "\U0001F1ED\U0001F1F0HK_3|1.1MB/s"
+      password: 0324fbc29561
+      port: 443
+      server: 5641sdds.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
     - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: mlkem768x25519plus.native.0rtt.gTIwU8DMK2WdhWvK0WSf5-CKf2YBE9kECcTD1EidSYakqXlXFPYxfMtw0jlqrDmwtAbCegiiViTKlPKnFJp0WahH3dAXV4ZA3vhI6DhTvZBPpAowAJpbjGR0qLGaI8QackClAhiNUHlAGJGZ_7wc5gsIMmuveZhp_vyiezBOt-QmnxltCvdMFLdAENxcVCXPnbUG_1LAL_hhEIsEUxNStEpZA4s7XcB18ftJP-Mf1JsLuToCr3VyZhq2S-qWQ_AatUFQXcE0OsIdKzeQhooEFhuO9gpfsQpDDGKxSCSDkiZUMyyNMfZ1G6KZShjN90YOj-eLFHIu-wJ4pkVnC6C9KvxWR4ZfVvXN3pDH0bZ49xkXRby6sluhBvd5DQOWNPsQQzaWwsI3t1dNhaasHWVqQSIrvABcpKYLi2aWTExZP3QcPNuTVSJepRlhRoIkjnRY6EdpqrsbPBa8yGZvqCbEcvys1VCxbCh2abYjSoVYK2cNiaIuLxS8OBiaemETKDsnrFFElnhtN_kJ2GUaY-M_JuuNb3I_ETalFwATdGypItGcHRmH1bc-nXQ0CpOKXEAHAoGgSRqtdCRO3YsqCUyGU3rD16mDd0G3BRGggKxwzPWW_hfMw1K3rmebY1FcE4PEgZG2ZJkpJflanwRJFWB6YiopZ4ErVyUjfyK6-gluuOqGgeVCXYxgE7AQnRSxyYY3gdgBWNef8valPKqVWnxPMuEVDqYPl6OLUOxlmLhthyqdj5BkhxyUPFIcqduY_KseHaphj1GP11egfVMORyqTXARwzwh4MEw_aJIoRlM0_LEPUbkK4Ei0I0FriNlffUUjU7FBcnJmfSGxR3pL-4DD2WdhWCEzhqs99fQwNimADCxKgLQQCSWP7Ba8gvi7gcM89JucOnDHIJuZd1mapeCwPAMgARpibqybunqFHUfMmiELXIyfoLO6fIMDXUwOCYCC5xbBTrqa72hOdXNvwBEeLtCFe1orVIl_eWNO8ccpm6IgaxmA9acmdySroeN0cpi_2LuRnYxylajFrjppR3p9XSzH1eujVXy95Pcn9sGRTquNVDhxZaplBUnMLJUe0cfBJbQDkKtt0vJaoPSWJtKNYrulRwYBXiMRe9E3RMKS15qD4GZgSmCsxlSSaNFIl8GxjbYBxEvILmVeUNdYS_SdyuYUSDQurbwatqaiKYQ_njxWvwIV0hs5dfS7tlMZf8lBzEKT0QCNJGVHccqKCba__8CocWMseAKoDdINQ9CW7nTA0nVHfADH13OCoPRZRjNjQQM1n_wlQyln78d6JfpiYge3mIsmUzl6RqZ6WdA0KcgI88xx9oC-jBNmhXBHtILEtnnGPGWHeVtI2KudvdNm2dat9uOJX9wdvVRL8ghjx0AeT3VKtgPFUmo5y_eDJqjMDKjKfBIEHmRyvVVj9txxn5hTiDu2ubM2e3nKx6SLMSRxuTiAC3efeCNyOQUvOBjP5fmO_HKVuMWxVSqOH2ltnzx0_rlHk_e1MllAsIoaNau5T-Iz4oA98UvLINmjfsxLdcexC_aMzKo-wFPBXntHAqeupe0A9hwzKLCtdNdwZe8
-      fingerprint: f2177762e279f67827ab65499dd2ff82385dd14595194c08b2c8fb111006a0fe
-      name: "\U0001F1E9\U0001F1EADE_15|2.2MB/s"
-      network: xhttp
-      port: "443"
-      server: chess.com
-      servername: nor.mouse-moj.site
-      tls: true
-      type: vless
-      udp: true
-      uuid: ddffa8f4-e108-43ef-a324-a823f535120e
-      xhttp-opts:
-        mode: auto
-        path: /api
-      xudp: true
+        - h3
+      auth_str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1EB\U0001F1F7FR_1|547KB/s"
+      obfs: ""
+      port: "36699"
+      protocol: ""
+      server: 163.172.117.163
+      skip-cert-verify: true
+      sni: bing.com
+      type: hysteria
+      up: "11"
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_5|1.6MB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: "13337"
+      server: uk-tube-01.stre4m.net
+      skip-cert-verify: true
+      sni: 127.0.0.1
+      type: hysteria2
+      up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_6|467KB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: "13337"
+      server: 128.254.186.222
+      skip-cert-verify: false
+      sni: mother-earth.fyi
+      type: hysteria2
+      up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_7|311KB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: "13337"
+      server: uk-tube-01.stre4m.net
+      skip-cert-verify: true
+      sni: ""
+      type: hysteria2
+      up: ""
     - client-fingerprint: firefox
+      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_30|673KB/s"
-      port: 443
+      name: "\U0001F1EF\U0001F1F5JP_1|1.0MB/s"
+      network: tcp
+      port: "443"
       reality-opts:
-        public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-        short-id: 8d0d0679f42ffd98
-      server: 196.196.148.76
-      servername: 8a2e72t.nl20.h1clayd.shop
-      skip-cert-verify: false
-      sni: 8a2e72t.nl20.h1clayd.shop
+        public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+        short-id: 9b1813e63f474741
+      server: 103.204.174.80
+      servername: gateway.icloud.com
       tls: true
       type: vless
       udp: true
-      uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_31|610KB/s"
-      port: 443
-      reality-opts:
-        public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-        short-id: 8d0d0679f42ffd98
-      server: 8a2e72t.nl20.h1clayd.shop
-      servername: 8a2e72t.nl20.h1clayd.shop
-      skip-cert-verify: false
-      sni: 8a2e72t.nl20.h1clayd.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    - client-fingerprint: ios
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_16|969KB/s"
-      port: 19482
-      reality-opts:
-        public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-        short-id: fa514b83
-      server: free.fugui.lol
-      servername: swdist.apple.com
-      skip-cert-verify: false
-      sni: swdist.apple.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    - delay: 1488
-      name: "\U0001F1F7\U0001F1F4RO_13|731KB/s|G001-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.35
-      skip-cert-verify: true
-      sub_tag: G001-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F5\U0001F1F1PL_4|1.7MB/s|R002-260618"
-      port: 443
-      server: 37.120.156.18
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_14|1.3MB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.33
-      skip-cert-verify: true
-      sni: 193.176.84.33
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_15|568KB/s|K001-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.33
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_16|143KB/s|R002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.33
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_32|874KB/s|P002-260618"
-      password: ""
-      port: 9002
-      server: 84.17.47.146
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F1\U0001F1FALU_1|396KB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 185.221.132.226
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F8\U0001F1ECSG_5|416KB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 152.233.9.239
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F1\U0001F1F9LT_2|293KB/s|K001-260618"
+      uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
+      xudp: true
+    - name: ❓Other_1|195KB/s|P002-260618
       password: None
       port: 443
-      server: 89.124.11.9
+      server: 167.88.60.242
       skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_17|424KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.36
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_17|1.1MB/s|R002-260618"
-      port: 443
-      server: 159.69.94.125
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_33|2.3MB/s|R002-260618"
-      port: 443
-      server: 51.158.243.91
-      skip-cert-verify: true
-      sni: 51.158.243.91
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_5|856KB/s|R002-260618"
-      port: 9443
-      server: 84.17.50.129
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_42|151KB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_43|1.3MB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      sni: 138.199.35.219
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_44|506KB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.196
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_45|671KB/s|P002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.196
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_34|1.2MB/s|P002-260618"
-      password: None
-      port: 443
-      server: 51.158.243.91
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_35|1.7MB/s|R002-260618"
-      password: None
-      port: 443
-      server: 149.36.51.129
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EB\U0001F1F7FR_4|369KB/s|R002-260618"
-      port: 443
-      server: 141.94.16.4
-      skip-cert-verify: true
-      sni: 141.94.16.4
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E8\U0001F1EDCH_3|1.6MB/s|K001-260618"
-      password: ""
-      port: 9443
-      server: 149.88.27.33
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_18|885KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.23
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1E9\U0001F1EADE_18|1.7MB/s|R002-260618"
-      port: 443
-      server: 149.36.50.129
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_46|1.2MB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.213
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_6|566KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 212.102.63.31
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F1\U0001F1FBLV_4|790KB/s|R002-260618"
-      port: 443
-      server: 109.248.147.66
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_47|265KB/s|R002-260618"
-      port: 443
-      server: 38.28.185.143
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1ED\U0001F1F7HR_1|622KB/s|R002-260618"
-      port: 443
-      server: 154.47.29.161
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F8\U0001F1ECSG_6|418KB/s|R002-260618"
-      port: 9443
-      server: 152.233.9.239
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EE\U0001F1EAIE_2|616KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 149.88.96.1
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_48|1.3MB/s|R002-260618"
-      port: 443
-      server: 12.202.180.118
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_7|939KB/s"
-      password: ""
-      port: 9443
-      server: 37.221.113.162
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_19|1.9MB/s|R002-260618"
-      port: 9002
-      server: 193.176.84.35
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EA\U0001F1F8ES_3|1.0MB/s|P002-260618"
-      password: None
-      port: 443
-      server: 130.195.250.34
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_49|651KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.220
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EE\U0001F1E9ID_2|154KB/s|R002-260618"
-      port: 443
-      server: 178.248.73.58
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_50|301KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.116
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_36|1.6MB/s|R002-260618"
-      port: 443
-      server: 103.97.88.154
-      skip-cert-verify: true
-      sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_8|1.8MB/s|R002-260618"
-      port: 443
-      server: 212.102.63.1
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_20|273KB/s|K001-260618"
-      password: "null"
-      port: 9002
-      server: 193.176.84.36
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F1\U0001F1FALU_2|1.5MB/s|K001-260618"
-      password: ""
-      port: 443
-      server: 185.221.132.226
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1EE\U0001F1F9IT_2|661KB/s|R002-260618"
-      port: 443
-      server: 93.42.177.250
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_51|1.3MB/s|K001-260618"
-      password: None
-      port: 9443
-      server: 149.88.21.140
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F0\U0001F1F7KR_3|2.5MB/s|R002-260618"
-      port: 443
-      server: 152.69.230.221
-      skip-cert-verify: true
-      sni: 152.69.230.221
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EE\U0001F1EAIE_3|368KB/s|R002-260618"
-      password: "null"
-      port: 443
-      server: 34.249.214.108
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: ❓Other_3|863KB/s|R002-260618
-      port: 9002
-      server: 84.17.47.148
-      skip-cert-verify: true
-      sni: 84.17.47.148
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_21|1017KB/s|P002-260618"
-      port: 9002
-      server: 193.176.84.23
-      skip-cert-verify: true
-      sni: www.bing.com
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_52|679KB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.220
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_53|232KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.216
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_54|1.7MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.213
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_22|406KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.40
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_55|361KB/s|R002-260618"
-      password: None
-      port: 443
-      server: 149.34.248.65
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EB\U0001F1F7FR_5|1.2MB/s|P002-260618"
-      password: None
-      port: 443
-      server: 149.102.245.65
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_56|273KB/s|P002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1EC\U0001F1E7GB_9|1.4MB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 84.17.50.214
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_10|1.2MB/s|R002-260618"
-      port: 443
-      server: 212.102.63.61
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_57|721KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.205
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_58|494KB/s|R002-260618"
-      password: ""
-      port: 9002
-      server: 138.199.35.201
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_59|321KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.120
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_23|312KB/s"
-      port: 9002
-      server: 193.176.84.33
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_24|989KB/s"
-      port: 9002
-      server: 193.176.84.34
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_60|749KB/s|R002-260618"
-      port: 8090
-      server: 209.148.53.153
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_61|614KB/s|R002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.201
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_62|245KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 129.153.93.183
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_63|954KB/s"
-      password: "null"
-      port: 443
-      server: 38.247.141.135
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_64|1.6MB/s|R002-260618"
-      port: 443
-      server: 121.127.34.82
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1F0DK_2|1.5MB/s|P002-260618"
-      password: None
-      port: 443
-      server: 185.245.84.50
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EE\U0001F1EAIE_4|1.2MB/s|K001-260618"
-      password: None
-      port: 443
-      server: 34.249.214.108
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_25|246KB/s"
-      port: 9002
-      server: 193.176.84.20
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EA\U0001F1EAEE_1|1.4MB/s|K001-260618"
-      password: None
-      port: 9443
-      server: 95.153.31.66
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_65|880KB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.205
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_37|546KB/s|R002-260618"
-      password: e4b72b531a2d10900519
-      port: 443
-      server: 82.196.9.7
-      sni: 52c40907.acsnet.co
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: testuser1
-    - name: "\U0001F1E8\U0001F1E6CA_3|726KB/s|K001-260618"
-      password: None
-      port: 443
-      server: 206.223.183.13
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_38|852KB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 161.129.60.66
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1ED\U0001F1F0HK_3|149KB/s|R002-260618"
-      port: 443
-      server: 202.85.53.25
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1ED\U0001F1F0HK_4|4.9MB/s|P002-260618"
-      port: 3128
-      server: 119.28.24.235
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_66|1.1MB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.196
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_67|191KB/s|R002-260618"
-      password: None
-      port: 9002
-      server: 138.199.35.200
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EF\U0001F1F5JP_5|354KB/s|R002-260618"
-      port: 443
-      server: fan.587475.xyz
-      sni: fan.587475.xyz
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_26|1.6MB/s|R002-260618"
-      port: 443
-      server: 185.163.110.194
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_27|736KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.20
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_68|209KB/s|R002-260618"
-      port: 443
-      server: 137.175.22.89
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EB\U0001F1F7FR_6|206KB/s|R002-260618"
-      port: 443
-      server: 141.94.16.4
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_69|277KB/s|R002-260618"
-      port: 443
-      server: 38.28.185.205
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_39|533KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 89.150.35.94
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_70|670KB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.213
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_71|239KB/s|R002-260618"
-      port: 8090
-      server: 98.101.229.212
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_72|526KB/s|P002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.220
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_73|1.2MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.200
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_28|602KB/s|Z001-260618"
-      port: 9002
-      server: 193.176.84.40
-      skip-cert-verify: true
-      sub_tag: Z001-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E8\U0001F1E6CA_4|885KB/s|P002-260618"
-      password: None
-      port: 443
-      server: 206.223.183.16
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E7\U0001F1E6BA_1|1.2MB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 185.164.35.16
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_29|166KB/s|Z001-260618"
-      port: 9002
-      server: 193.176.84.33
-      skip-cert-verify: true
-      sub_tag: Z001-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FF\U0001F1E6ZA_1|431KB/s|R002-260618"
-      port: 443
-      server: 197.242.159.23
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_74|468KB/s|R002-260618"
-      password: "null"
-      port: 9002
-      server: 138.199.35.201
-      skip-cert-verify: true
-      sni: 138.199.35.201
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1E9\U0001F1EADE_19|369KB/s"
-      password: "null"
-      port: 9002
-      server: 158.173.154.2
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1EE\U0001F1EAIE_5|376KB/s|K001-260618"
-      password: None
-      port: 443
-      server: 18.200.158.139
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1EE\U0001F1EAIE_6|442KB/s|P002-260618"
-      password: "null"
-      port: 443
-      server: 18.200.158.139
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1E7\U0001F1EABE_1|701KB/s|R002-260618"
-      port: 443
-      server: 146.70.176.242
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_75|357KB/s|R002-260618"
-      password: e4b72b531a2d10900519
-      port: 443
-      server: 162.243.146.243
-      sni: a2f392f3.acsnet.co
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: testuser1
-    - name: "\U0001F1FA\U0001F1F8US_76|317KB/s|R002-260618"
-      port: 443
-      server: 38.28.185.222
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_30|528KB/s|P002-260618"
-      password: None
-      port: 9002
-      server: 193.176.84.23
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EA\U0001F1F8ES_4|815KB/s|R002-260618"
-      password: "null"
-      port: 8090
-      server: 80.24.34.107
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_77|1009KB/s|R002-260618"
-      port: 443
-      server: 193.239.236.134
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_78|382KB/s|P002-260618"
-      password: None
-      port: 8090
-      server: 209.148.53.153
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EE\U0001F1EAIE_7|1.0MB/s|P002-260618"
-      password: None
-      port: 443
-      server: 149.88.96.12
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_79|324KB/s|R002-260618"
-      port: 443
-      server: 216.107.139.82
-      skip-cert-verify: true
-      sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_31|518KB/s|P002-260618"
-      port: 9002
-      server: 193.176.84.36
-      skip-cert-verify: true
-      sni: www.bing.com
       sub_tag: P002-260618
       tls: true
       type: http
@@ -2634,63 +275,34 @@ proxies:
       ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
       keepalive: "25"
       mtu: 1280
-      name: "\U0001F1E8\U0001F1F3CN_1|196KB/s"
+      name: "\U0001F1E8\U0001F1F3CN_1|129KB/s"
       persistent-keepalive: "25"
-      port: 7156
-      private-key: WKb4k4mzeFVwFf6Zqt91ukQkFIGNUJoCYCKM97S8QW8=
-      public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-      reserved:
-        - 128
-        - 37
-        - 84
-      server: 8.6.112.187
-      type: wireguard
-      udp: true
-    - ip: 172.16.0.2/32
-      ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
-      keepalive: "25"
-      mtu: 1280
-      name: ❓Other_4|394KB/s
-      persistent-keepalive: "25"
-      port: 7103
-      private-key: QJEpilscgBJU68hsICv40+5eEvOFp0TOb5WqAeu9Gls=
-      public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-      reserved:
-        - 251
-        - 139
-        - 179
-      server: 8.6.112.196
-      type: wireguard
-      udp: true
-    - ip: 172.16.0.2/32
-      ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
-      keepalive: "25"
-      mtu: 1280
-      name: "\U0001F1E8\U0001F1F3CN_2|556KB/s"
-      persistent-keepalive: "25"
-      port: 8742
-      private-key: kOH5vgOwh9ifsB/tTAgoOjW/02SgvpVKgog7ynk1m10=
-      public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-      reserved:
-        - 111
-        - 24
-        - 156
-      server: 8.6.112.206
-      type: wireguard
-      udp: true
-    - ip: 172.16.0.2/32
-      ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
-      keepalive: "25"
-      mtu: 1280
-      name: ❓Other_5|161KB/s
-      persistent-keepalive: "25"
-      port: 7156
-      private-key: uJRcdmVElvOV+o6BUW0D6tn/kltIIETT1bt2i7M75nQ=
+      port: 2408
+      private-key: GC9J3ifRy5aEc9oezkMk4uxMuB27AWmAySH3m1Qzr3E=
       public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
       reserved:
         - 75
-        - 52
-        - 97
-      server: 8.6.112.233
+        - 219
+        - 32
+      server: 8.6.112.183
       type: wireguard
       udp: true
+    - ip: 172.16.0.2/32
+      keepalive: "5"
+      mtu: 1280
+      name: ❓Other_2|197KB/s
+      persistent-keepalive: "5"
+      port: 4500
+      private-key: kPHu3NuyH/jqGQuaW7f/3jXpbM5Wr+SG7A3PK7EW7Eo=
+      public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+      reserved:
+        - 235
+        - 219
+        - 112
+      server: 162.159.192.1
+      type: wireguard
+      udp: true
+      wnoise: quic
+      wnoisecount: "5"
+      wnoisedelay: "5"
+      wpayloadsize: 40-90

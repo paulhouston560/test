@@ -1,44 +1,8 @@
 proxies:
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1ED\U0001F1F0HK_1|5.0MB/s|YT-CN|NF|0%"
-      network: ws
-      port: "16622"
-      server: m.cnmjin.net
-      skip-cert-verify: false
-      tls: false
-      type: vmess
+    - cipher: 2022-blake3-aes-128-gcm
+      name: "\U0001F1FA\U0001F1F8US_1|3.0MB/s|GPT⁺|YT-US|NF|D+|0%"
+      password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
+      port: 44326
+      server: 68.164.50.198
+      type: ss
       udp: true
-      uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-      ws-opts:
-        headers:
-            Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-        path: /
-      xudp: true
-    - name: "\U0001F1FA\U0001F1F8US_1|1.2MB/s|GPT⁺|YT-US|NF|17%"
-      port: 443
-      server: 167.88.60.242
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - alpn:
-        - h3
-      auth_str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1EB\U0001F1F7FR_1|1.0MB/s|GPT⁺|34%"
-      obfs: ""
-      port: "36699"
-      protocol: ""
-      server: 163.172.117.163
-      skip-cert-verify: true
-      sni: bing.com
-      type: hysteria
-      up: "11"
-    - name: "\U0001F1F0\U0001F1F7KR_1|2.3MB/s|GPT⁺|6%"
-      password: ""
-      port: "1080"
-      server: 59.11.209.162
-      skip-cert-verify: true
-      type: socks5
-      username: ""

@@ -1,38 +1,60 @@
 proxies:
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1F5\U0001F1F1PL_1|3.3MB/s|GPT⁺|YT-PL|NF|0%"
-      obfs: ""
-      obfs-password: ""
-      password: 26a4d668-904e-4fe9-874c-66860c593549
+    - name: "\U0001F1ED\U0001F1F0HK_1|6.8MB/s|GPT⁺|YT-HK|NF|D+|0%"
+      password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+      port: 27110
+      server: hkff.fzvip1.com
+      skip-cert-verify: true
+      sni: www.biliimg.com
+      type: trojan
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1FA\U0001F1F8US_1|2.5MB/s|GPT⁺|YT-US|NF|D+|0%"
+      port: 27957
+      server: 64.81.35.177
+      type: vmess
+      uuid: 8a8fe3ed-a934-4599-959f-fafd20d1cb59
+    - client-fingerprint: chrome
+      name: "\U0001F1F9\U0001F1FCTW_1|1.4MB/s|GPT⁺|YT-TW|NF|D+|0%"
+      password: 0324fbc29561
       port: 443
-      server: pl-reserv.alderfield.apruxdomain.xyz
-      skip-cert-verify: false
-      sni: pl-reserv.alderfield.apruxdomain.xyz
-      type: hysteria2
-      up: ""
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: 6b8f273de0a8
-      name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s|GPT⁺|YT-NL|NF|D+|0%"
-      network: grpc
+      server: mfjh645drfj1dr6j5.df6h451rh.xin
+      servername: px.ads.linkedin.com
+      skip-cert-verify: true
+      sni: px.ads.linkedin.com
+      tls: true
+      type: anytls
+      x-toolall-mihomo: true
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_2|1.4MB/s|GPT⁺|YT-US|NF|D+|100%"
+      network: ws
       port: 443
-      reality-opts:
-        public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
-        short-id: 93dc5bd3c245edc3
-      server: 196.242.10.64
-      servername: 00a70eg.il1.safetunn.shop
-      skip-cert-verify: false
-      sni: 00a70eg.il1.safetunn.shop
+      server: guessable-turnpikes.cdn-content.com
+      servername: guessable-turnpikes.cdn-content.com
       tls: true
       type: vless
-      udp: true
-      uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+      uuid: 30e6520c-b1a6-4a3f-864c-e39dbfe22bf4
+      ws-opts:
+        headers:
+            Host: guessable-turnpikes.cdn-content.com
+        path: /ws
+      x-toolall-mihomo: true
     - alpn:
         - h3
       auth-str: dongtaiwang.com
       down: "55"
-      name: "\U0001F1FA\U0001F1F8US_1|1.3MB/s|GPT⁺|YT-US|NF|1%"
+      name: "\U0001F1FA\U0001F1F8US_3|1.5MB/s|GPT⁺|YT-US|NF|1%"
+      port: 11008
+      server: 38.6.222.132
+      skip-cert-verify: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_4|1.2MB/s|GPT⁺|YT-US|NF|1%"
       password: dongtaiwang.com
       port: 11008
       server: 38.6.222.131
@@ -42,125 +64,11 @@ proxies:
       tls: true
       type: hysteria
       up: "11"
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_2|1.3MB/s|GPT⁺|YT-US|NF|1%"
-      password: dongtaiwang.com
-      port: 11008
-      server: 38.6.222.132
-      servername: bing.com
-      skip-cert-verify: true
-      sni: bing.com
-      tls: true
-      type: hysteria
-      up: "11"
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s|GPT⁺|D+|0%"
-      network: ws
-      password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-      port: 443
-      server: 104.21.79.17
-      skip-cert-verify: false
-      sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-      type: trojan
-      udp: true
-      ws-opts:
-        headers:
-            User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-    - name: "\U0001F1FA\U0001F1F8US_3|1.7MB/s|GPT⁺|YT-US|NF|80%"
-      password: "null"
-      port: 9002
-      server: 138.199.35.198
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - auth: 96c05d38-f509-4968-8970-4a11918983ec
-      name: "\U0001F1E9\U0001F1EADE_2|2.5MB/s|GPT|31%"
-      password: 96c05d38-f509-4968-8970-4a11918983ec
-      port: 443
-      server: 177.3.221.167
-      skip-cert-verify: true
-      sni: de-reserv.alderfield.apruxdomain.xyz
-      type: hysteria2
-    - name: "\U0001F1FA\U0001F1F8US_4|1.5MB/s|GPT⁺|NF|D+|0%"
-      port: 443
-      server: 172.64.69.89
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: 8cafe89a2a70
-      name: "\U0001F1F3\U0001F1F1NL_2|1.0MB/s|GPT⁺|YT-RU|NF|0%"
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: _3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs
-        short-id: 69168c6957418f5a
-      server: fcfb68g.nl28.nodegate.club
-      servername: fcfb68g.nl28.nodegate.club
-      skip-cert-verify: false
-      sni: fcfb68g.nl28.nodegate.club
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-    - name: "\U0001F1FA\U0001F1F8US_5|1.0MB/s|GPT⁺|YT-US|87%"
-      password: "null"
-      port: 9002
-      server: 138.199.35.214
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - alpn:
-        - h3
-        - h2
-        - http/1.1
-      client-fingerprint: ios
-      name: "\U0001F1F8\U0001F1ECSG_1|1.4MB/s|GPT⁺|NF|D+|9%"
-      network: ws
-      port: 443
-      server: 172.67.67.89
-      servername: 1.proxy2.us.ci.
-      skip-cert-verify: false
-      sni: 1.proxy2.us.ci.
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-      ws-opts:
-        headers:
-            Host: 1.proxy2.us.ci.
-        path: /?ed=2560
-    - name: "\U0001F1EC\U0001F1E7GB_1|1.3MB/s|GPT⁺|YT-GB|NF|60%"
-      password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-      port: 443
-      server: gb002.fjolskylduoryggisverndar.com
-      skip-cert-verify: true
-      sni: gb002.fjolskylduoryggisverndar.com
-      type: anytls
-      udp: true
-    - name: "\U0001F1F8\U0001F1ECSG_2|1.0MB/s|GPT⁺|NF|D+|9%"
-      network: ws
-      port: "8080"
-      server: 104.25.0.1
-      servername: nautica-cff.kloningstrife002.workers.dev
-      type: vless
-      udp: true
-      uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-      ws-opts:
-        headers:
-            Host: nautica-cff.kloningstrife002.workers.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-        path: /138.2.74.219-28616
-      xudp: true
+      x-toolall-mihomo: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1FA\U0001F1F8US_5|2.5MB/s|GPT⁺|YT-US|NF|D+|0%"
+      port: 10470
+      server: 64.81.35.177
+      type: vmess
+      uuid: 59593319-fa95-426a-de90-ecede7896332

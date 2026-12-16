@@ -1,9 +1,10 @@
 proxies:
-    - name: "\U0001F1ED\U0001F1F0HK_1|1.1MB/s|GPT⁺|YT-HK|NF|D+"
-      password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-      port: 27120
-      server: f01.fzvip1.com
-      skip-cert-verify: true
-      sni: www.biliimg.com
-      type: trojan
+    - cipher: chacha20-ietf-poly1305
+      name: "\U0001F1F8\U0001F1ECSG_1|4.7MB/s|GPT⁺|YT-SG|NF|1%"
+      password: 4b6bc6ca5a8dc860
+      port: 18888
+      server: 43.160.157.206
+      skip-cert-verify: false
+      tls: false
+      type: ss
       udp: true

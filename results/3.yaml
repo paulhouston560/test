@@ -1,60 +1,35 @@
 proxies:
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: 20 Mbps
-      name: "\U0001F1FA\U0001F1F8US_1|1.3MB/s|GPT⁺|YT-US|NF|1%"
-      port: 25674
-      protocol: udp
-      server: 38.174.184.195
+    - name: "\U0001F1EF\U0001F1F5JP_1|1.7MB/s|GPT⁺|1%"
+      port: 443
+      server: 18.182.134.122
       skip-cert-verify: true
-      sni: bing.com
-      type: hysteria
-      up: 20 Mbps
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_2|3.1MB/s|GPT⁺|YT-CN|NF|0%"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
-        short-id: 203a26ad1f416a64
-      server: 140.174.60.5
-      servername: www.cloudflare.com
       tls: true
-      type: vless
+      type: http
+    - cipher: aes-256-gcm
+      name: "\U0001F1E9\U0001F1EADE_1|2.3MB/s|GPT⁺|YT-TR|NF|0%"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 82.153.62.145
+      type: ss
       udp: true
-      uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-      xudp: true
     - alpn:
         - h3
       auth-str: dongtaiwang.com
-      down: 55 Mbps
-      name: "\U0001F1FA\U0001F1F8US_3|1.4MB/s|GPT⁺|YT-US|NF|1%"
-      port: 25672
-      protocol: udp
-      server: 137.175.82.43
-      skip-cert-verify: true
-      sni: bing.com
-      type: hysteria
-      up: 11 Mbps
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_4|1.3MB/s|GPT⁺|YT-US|NF|1%"
-      port: 25673
-      server: 137.175.82.44
+      down: "100"
+      name: "\U0001F1FA\U0001F1F8US_1|1.2MB/s|GPT⁺|YT-US|NF|11%"
+      port: 35678
+      server: 204.202.24.20
       skip-cert-verify: true
       type: hysteria
-      up: "11"
+      up: "100"
       x-toolall-mihomo: true
     - alpn:
         - h3
       auth-str: dongtaiwang.com
       down: "20"
-      name: "\U0001F1FA\U0001F1F8US_5|1.4MB/s|GPT⁺|YT-US|NF|11%"
+      name: "\U0001F1FA\U0001F1F8US_2|1.2MB/s|GPT⁺|YT-US|NF|11%"
       port: 35678
+      protocol: udp
       server: 204.202.24.21
       skip-cert-verify: true
       type: hysteria
@@ -64,7 +39,7 @@ proxies:
         - h3
       auth-str: dongtaiwang.com
       down: "100"
-      name: "\U0001F1FA\U0001F1F8US_6|1.4MB/s|GPT⁺|YT-US|NF|11%"
+      name: "\U0001F1FA\U0001F1F8US_3|1.2MB/s|GPT⁺|YT-US|NF|11%"
       password: dongtaiwang.com
       port: 35678
       server: 204.202.24.20
@@ -79,7 +54,7 @@ proxies:
         - h3
       auth-str: dongtaiwang.com
       down: "20"
-      name: "\U0001F1FA\U0001F1F8US_7|1.2MB/s|GPT⁺|YT-US|NF|11%"
+      name: "\U0001F1FA\U0001F1F8US_4|1.0MB/s|GPT⁺|YT-US|NF|11%"
       password: dongtaiwang.com
       port: 35678
       server: 204.202.24.21
@@ -93,34 +68,19 @@ proxies:
     - alpn:
         - h3
       auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_8|1.5MB/s|GPT⁺|YT-CN|NF|1%"
-      password: dongtaiwang.com
-      port: 11008
-      server: 38.6.222.131
-      servername: bing.com
-      skip-cert-verify: true
-      sni: bing.com
-      tls: true
-      type: hysteria
-      up: "11"
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: github.com/Alvin9999-newpac/fanqiang
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_9|1.3MB/s|GPT⁺|YT-CN|NF|1%"
-      port: 22335
-      server: 198.200.57.142
+      down: "20"
+      name: "\U0001F1FA\U0001F1F8US_5|1.1MB/s|GPT⁺|YT-US|NF|D+|11%"
+      port: 35678
+      server: 204.202.24.22
       skip-cert-verify: true
       type: hysteria
-      up: "11"
+      up: "20"
       x-toolall-mihomo: true
     - alpn:
         - h3
       auth-str: dongtaiwang.com
       down: "20"
-      name: "\U0001F1FA\U0001F1F8US_10|1.4MB/s|GPT⁺|YT-US|NF|D+|11%"
+      name: "\U0001F1FA\U0001F1F8US_6|1.2MB/s|GPT⁺|YT-US|NF|D+|11%"
       password: dongtaiwang.com
       port: 35678
       server: 204.202.24.22
@@ -131,56 +91,57 @@ proxies:
       type: hysteria
       up: "20"
       x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_1|1.0MB/s|GPT⁺|NF|27%"
-      password: ""
-      port: 23856
-      server: 51.159.225.196
+    - name: "\U0001F1E9\U0001F1EADE_2|1.3MB/s|GPT⁺|YT-DE|NF|57%"
+      port: 9002
+      server: 158.173.154.3
       skip-cert-verify: true
       tls: true
       type: http
       udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_11|1.3MB/s|GPT⁺|YT-US|NF|D+|11%"
-      port: 35678
-      server: 204.202.24.22
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.1MB/s|GPT⁺|NF|67%"
+      port: 9002
+      server: 84.17.47.125
       skip-cert-verify: true
-      type: hysteria
-      up: "20"
-      x-toolall-mihomo: true
+      tls: true
+      type: http
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_3|2.4MB/s|GPT⁺|NF|60%"
+      port: 1270
+      server: 82.153.62.44
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1FA\U0001F1F8US_7|2.9MB/s|GPT⁺|YT-DE|D+|0%"
+      port: 443
+      server: 172.64.68.89
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
     - alpn:
         - h3
       auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_12|1.3MB/s|GPT⁺|YT-CN|NF|1%"
+      down: 55 Mbps
+      name: "\U0001F1FA\U0001F1F8US_8|1.1MB/s|GPT⁺|YT-CN|NF|1%"
       port: 11008
+      protocol: udp
       server: 38.6.222.132
       skip-cert-verify: true
+      sni: bing.com
       type: hysteria
-      up: "11"
-      x-toolall-mihomo: true
+      up: 11 Mbps
     - alpn:
         - h3
       auth-str: dongtaiwang.com
       down: "55"
-      name: "\U0001F1FA\U0001F1F8US_13|1.5MB/s|GPT⁺|YT-CN|NF|1%"
-      port: 11008
-      server: 38.6.222.131
-      skip-cert-verify: true
-      type: hysteria
-      up: "11"
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_14|1.1MB/s|GPT⁺|YT-US|NF|1%"
+      name: "\U0001F1FA\U0001F1F8US_9|1.1MB/s|GPT⁺|YT-US|NF|1%"
       password: dongtaiwang.com
-      port: 25673
+      port: 45678
       server: 137.175.82.41
       servername: bing.com
       skip-cert-verify: true
@@ -194,52 +155,53 @@ proxies:
       auth-str: dongtaiwang.com
       auth_str: dongtaiwang.com
       down: 55
-      name: "\U0001F1EB\U0001F1F7FR_1|1.5MB/s|GPT⁺|29%"
+      name: "\U0001F1EB\U0001F1F7FR_1|1.3MB/s|GPT⁺|29%"
       port: 36699
       protocol: udp
       server: 163.172.117.163
       skip-cert-verify: true
       type: hysteria
       up: 11
+    - name: "\U0001F1F3\U0001F1F1NL_2|1.7MB/s|GPT⁺|NF|D+|30%"
+      port: 9002
+      server: 84.17.47.124
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alpn:
+        - h3
+      auth-str: github.com/Alvin9999-newpac/fanqiang
+      auth_str: github.com/Alvin9999-newpac/fanqiang
+      down: 20
+      name: "\U0001F1EB\U0001F1F7FR_2|1.3MB/s|GPT⁺|29%"
+      port: 55668
+      server: 195.154.44.227
+      skip-cert-verify: true
+      type: hysteria
+      up: 20
     - alpn:
         - h3
       auth-str: dongtaiwang.com
       down: "55"
-      name: "\U0001F1EB\U0001F1F7FR_2|2.2MB/s|GPT⁺|D+|29%"
-      port: 24667
+      name: "\U0001F1EB\U0001F1F7FR_3|1.2MB/s|GPT⁺|D+|29%"
+      port: 33221
       protocol: udp
-      server: 62.210.124.132
+      server: 62.210.70.191
       skip-cert-verify: true
       type: hysteria
       up: "11"
       x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_2|1.1MB/s|GPT⁺|NF|21%"
-      password: "null"
-      port: 443
-      server: 185.140.209.235
+    - name: "\U0001F1E7\U0001F1E6BA_1|2.2MB/s|GPT⁺|YT-US|NF|0%"
+      password: None
+      port: 9443
+      server: 185.164.35.16
       skip-cert-verify: true
       tls: true
       type: http
       udp: true
-      username: "null"
-    - name: "\U0001F1EE\U0001F1EAIE_1|1.3MB/s|GPT⁺|NF|46%"
-      port: 443
-      server: 149.88.96.1
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_15|3.0MB/s|GPT⁺|NF|D+|0%"
-      password: ""
-      port: 443
-      server: 172.64.68.89
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
       x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_3|2.7MB/s|GPT⁺|NF|52%"
+    - name: "\U0001F1F3\U0001F1F1NL_3|2.2MB/s|GPT⁺|NF|52%"
       port: 443
       server: 149.36.51.129
       skip-cert-verify: true
@@ -247,133 +209,801 @@ proxies:
       type: http
       udp: true
       x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_16|1.2MB/s|GPT⁺|NF|85%"
+    - name: "\U0001F1FA\U0001F1F8US_10|2.2MB/s|GPT⁺|YT-US|NF|D+|0%"
       password: "null"
-      port: 9002
-      server: 138.199.35.214
+      port: 443
+      server: 23.133.176.14
       skip-cert-verify: true
-      sni: 138.199.35.214
+      sni: 23.133.176.14
+      tls: true
+      type: http
+      username: "null"
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_4|2.1MB/s|GPT⁺|NF|0%"
+      port: 1270
+      server: 64.204.147.53
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1FA\U0001F1F8US_11|1.5MB/s|GPT⁺|YT-US|NF|57%"
+      port: 9002
+      server: 138.199.35.201
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1F3\U0001F1F1NL_4|2.4MB/s|GPT⁺|NF|0%"
+      password: "null"
+      port: 19362
+      server: 51.159.225.197
+      skip-cert-verify: true
+      sni: 51.159.225.197
       tls: true
       type: http
       udp: true
       username: "null"
-      x-toolall-mihomo: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_1|1.6MB/s|GPT⁺|YT-US|NF|0%"
-      password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-      port: 443
-      server: 18.170.86.246
-      type: ss
-    - name: "\U0001F1F3\U0001F1F1NL_4|2.2MB/s|GPT⁺|NF|D+|30%"
-      port: 9002
-      server: 84.17.47.124
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EC\U0001F1E7GB_1|2.1MB/s|GPT⁺|NF|D+|0%"
-      port: 443
-      server: 212.102.63.31
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_2|1.7MB/s|GPT⁺|YT-CN|NF|100%"
-      password: "null"
-      port: 9002
-      server: 158.173.154.5
-      skip-cert-verify: true
-      sni: 158.173.154.5
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_3|2.4MB/s|GPT⁺|YT-US|NF|0%"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-      port: "443"
-      server: 18.199.166.160
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_4|2.4MB/s|GPT⁺|YT-US|NF|0%"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-      port: "443"
-      server: 3.127.220.86
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_5|2.1MB/s|GPT⁺|NF|0%"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-      port: "443"
-      server: 3.69.231.117
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_6|1.8MB/s|GPT⁺|NF|0%"
-      password: 1D5X8ualiJ/ce/3+wgcKASZlj+OC7zIoHYUUkTuQ3N8=
-      port: "443"
-      server: 54.247.210.198
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_7|2.4MB/s|GPT⁺|NF|0%"
-      password: y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs=
-      port: "443"
-      server: 34.242.86.74
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_8|1.1MB/s|GPT⁺|YT-US|NF|0%"
-      password: OeYFs97sLm/7o2pXjgtbqzZHa/uldhoKEdD4lnkwg9k=
-      port: "443"
-      server: 54.216.84.136
-      type: ss
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_9|1.2MB/s|GPT⁺|YT-US|NF|0%"
-      password: Q9yf68b1TUbH9WSJMrH6G1U7jupmmOG0RWUhsnzbTTI=
-      port: "443"
-      server: 18.203.126.22
-      type: ss
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_5|1.1MB/s|GPT⁺|NF|9%"
-      port: 443
-      server: 185.246.153.42
-      skip-cert-verify: true
-      sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
-      tls: true
-      type: http
-      udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_10|1.8MB/s|GPT⁺|YT-US|NF|0%"
-      password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
-      port: "443"
-      server: 108.130.109.144
-      type: ss
-      udp: true
-    - client-fingerprint: firefox
-      encryption: none
+    - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1EEFI_1|1.3MB/s|GPT⁺|YT-RU|D+|0%"
+      http-opts:
+        headers: {}
+        path:
+            - /
+      name: "\U0001F1EC\U0001F1E7GB_1|2.0MB/s|GPT⁺|NF|84%"
       network: tcp
-      port: "443"
+      port: "52014"
       reality-opts:
-        public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
-        short-id: ""
-      server: 2.26.191.54
-      servername: nl.duvalio.com
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.114.120.97
+      servername: cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
+    - name: "\U0001F1F3\U0001F1F1NL_5|2.6MB/s|GPT⁺|NF|27%"
+      port: 23856
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_5|1.2MB/s|GPT⁺|YT-CN|NF|100%"
+      port: 9002
+      server: 158.173.154.5
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_6|2.5MB/s|GPT⁺|NF|27%"
+      password: None
+      port: 23856
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EC\U0001F1F7GR_1|1.3MB/s|GPT⁺|D+|0%"
+      password: ""
+      port: 443
+      server: 149.22.85.78
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: ""
+      x-toolall-mihomo: true
+    - name: "\U0001F1F3\U0001F1F1NL_7|1.6MB/s|GPT⁺|NF|27%"
+      password: "null"
+      port: 23856
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_8|2.4MB/s|GPT⁺|NF|60%"
+      password: "null"
+      port: 9002
+      server: 84.17.47.148
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_9|1.1MB/s|GPT⁺|NF|60%"
+      password: None
+      port: 9002
+      server: 84.17.47.146
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_10|1.3MB/s|GPT⁺|NF|60%"
+      port: 9002
+      server: 84.17.47.149
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_11|1.2MB/s|GPT⁺|NF|50%"
+      password: "null"
+      port: 9002
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_1|2.3MB/s|GPT
+      password: exaxgqkKkd0TAMrCxeonWg==
+      port: 1443
+      server: twmoon1-cdn-route.couldflare-cdn.com
+      skip-cert-verify: false
+      sni: twmoon1-cdn-route.couldflare-cdn.com
+      tls: true
+      type: http
+      username: mrwdfNTD8M79LCukCieldrqZWqs=
+    - name: "\U0001F1F8\U0001F1ECSG_1|1.6MB/s|GPT⁺|YT-ID|NF|18%"
+      port: 443
+      server: 194.233.73.140
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F7\U0001F1F4RO_1|1.3MB/s|GPT⁺|NF|50%"
+      password: None
+      port: 9002
+      server: 193.176.84.22
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_12|2.6MB/s|GPT⁺|YT-US|NF|D+|0%"
+      port: 443
+      server: 23.133.176.14
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_13|1.0MB/s|GPT⁺|YT-US|NF|80%"
+      password: None
+      port: 9002
+      server: 138.199.35.200
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F8\U0001F1ECSG_2|1.3MB/s|GPT⁺|YT-SG|D+|17%"
+      port: 443
+      server: 154.26.138.236
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_14|1.2MB/s|GPT⁺|YT-US|NF|1%"
+      password: dongtaiwang.com
+      port: 25671
+      server: 137.175.82.41
+      servername: bing.com
+      skip-cert-verify: true
+      sni: bing.com
+      tls: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_15|1.0MB/s|GPT⁺|YT-US|NF|1%"
+      password: dongtaiwang.com
+      port: 25672
+      server: 137.175.82.43
+      servername: bing.com
+      skip-cert-verify: true
+      sni: bing.com
+      tls: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - name: "\U0001F1FA\U0001F1F8US_16|1.1MB/s|GPT⁺|YT-US|NF|57%"
+      password: None
+      port: 9002
+      server: 138.199.35.201
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1FA\U0001F1F8US_17|1.2MB/s|GPT⁺|YT-US|NF|56%"
+      password: "null"
+      port: 9002
+      server: 138.199.35.216
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1FA\U0001F1F8US_18|1.2MB/s|GPT⁺|YT-US|NF|75%"
+      password: "null"
+      port: 9002
+      server: 138.199.35.197
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1EC\U0001F1E7GB_2|1.5MB/s|GPT⁺|NF|D+|0%"
+      port: 8443
+      server: 77.221.136.60
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_19|1.0MB/s|GPT⁺|YT-US|NF|86%"
+      password: None
+      port: 9002
+      server: 138.199.35.218
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_20|1.1MB/s|GPT⁺|YT-US|NF|1%"
+      password: dongtaiwang.com
+      port: 25671
+      server: 137.175.82.42
+      servername: bing.com
+      skip-cert-verify: true
+      sni: bing.com
+      tls: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_21|1.2MB/s|GPT|YT-US|NF|1%"
+      port: 25671
+      server: 137.175.82.42
+      skip-cert-verify: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_22|1.2MB/s|GPT⁺|YT-US|NF|1%"
+      port: 25672
+      server: 137.175.82.43
+      skip-cert-verify: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_23|1.3MB/s|GPT⁺|YT-US|NF|1%"
+      port: 25671
+      server: 137.175.82.41
+      skip-cert-verify: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - name: "\U0001F1FA\U0001F1F8US_24|1.2MB/s|GPT⁺|YT-US|NF|78%"
+      port: 9002
+      server: 138.199.35.199
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "20"
+      name: "\U0001F1FA\U0001F1F8US_25|1.6MB/s|GPT⁺|YT-US|NF|1%"
+      port: 25674
+      server: 38.174.184.195
+      skip-cert-verify: true
+      type: hysteria
+      up: "20"
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "20"
+      name: "\U0001F1FA\U0001F1F8US_26|1.4MB/s|GPT|YT-US|NF|1%"
+      password: dongtaiwang.com
+      port: 25674
+      server: 38.174.184.195
+      servername: bing.com
+      skip-cert-verify: true
+      sni: bing.com
+      tls: true
+      type: hysteria
+      up: "20"
+      x-toolall-mihomo: true
+    - name: "\U0001F1FA\U0001F1F8US_27|2.0MB/s|GPT⁺|YT-US|NF|40%"
+      port: 443
+      server: 68.235.56.59
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1E9\U0001F1EADE_6|2.2MB/s|GPT⁺|52%"
+      password: None
+      port: 443
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - alpn:
+        - h3
+      auth-str: github.com/Alvin9999-newpac/fanqiang
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_28|1.0MB/s|GPT⁺|YT-CN|NF|1%"
+      port: 22335
+      server: 198.200.57.142
+      skip-cert-verify: true
+      type: hysteria
+      up: "11"
+      x-toolall-mihomo: true
+    - name: "\U0001F1FA\U0001F1F8US_29|2.1MB/s|GPT⁺|YT-US|NF|46%"
+      port: 443
+      server: 149.22.88.65
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1F9\U0001F1EDTH_1|1.5MB/s|GPT⁺|YT-RU|0%"
+      password: 1pB7HV6u
+      port: 42000
+      server: 151.246.109.158
+      type: socks5
+      username: AJ3d9gJw
+    - name: "\U0001F1F9\U0001F1FCTW_1|5.0MB/s|GPT⁺|YT-TW|NF|D+|0%"
+      password: exaxgqkKkd0TAMrCxeonWg==
+      port: 443
+      server: tw4-cdn-route.couldflare-cdn.com
+      sni: tw4-cdn-route.couldflare-cdn.com
+      tls: true
+      type: http
+      udp: true
+      username: mrwdfNTD8M79LCukCieldrqZWqs=
+    - name: "\U0001F1E8\U0001F1E6CA_1|2.0MB/s|GPT⁺|YT-CA|NF|D+|46%"
+      password: None
+      port: 9443
+      server: 149.88.98.81
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1FB\U0001F1F3VN_1|1.5MB/s|GPT⁺"
+      password: jHsK2gqs
+      port: 62000
+      server: 103.184.113.164
+      type: socks5
+      udp: true
+      username: qT46DZLv
+    - name: "\U0001F1F7\U0001F1F4RO_2|1.2MB/s|GPT⁺|50%"
+      port: 9002
+      server: 193.176.84.17
+      skip-cert-verify: true
+      sni: www.bing.com
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F9\U0001F1EDTH_2|2.0MB/s|GPT⁺|D+|0%"
+      password: YlRoWvE0dL_cUqS94wPeKnA4
+      port: 62000
+      server: 87.84.49.140
+      type: socks5
+      username: ks878449260d
+    - name: "\U0001F1EC\U0001F1E7GB_3|2.5MB/s|GPT⁺|NF|D+|60%"
+      port: 9443
+      server: 84.17.50.214
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1EC\U0001F1E7GB_4|1.0MB/s|GPT⁺|50%"
+      password: e4b72b531a2d10900519
+      port: 443
+      server: 206.189.118.214
+      sni: cebd76d6.acsnet.co
+      tls: true
+      type: http
+      udp: true
+      username: testuser1
+    - alterId: 0
+      cipher: auto
+      country: "\U0001F1FA\U0001F1F8US"
+      delay: 2240
+      h2-opts: {}
+      http-opts: {}
+      name: "\U0001F1E9\U0001F1EADE_7|2.0MB/s|GPT⁺|NF|19%"
+      network: tcp
+      port: 1270
+      server: 64.204.147.161
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1E7\U0001F1ECBG_1|1.3MB/s|GPT⁺|70%"
+      password: None
+      port: 443
+      server: 185.94.192.210
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - cipher: aes-256-gcm
+      country: "\U0001F1EE\U0001F1F7 IR"
+      delay: 2129
+      name: "\U0001F1E7\U0001F1F7BR_1|1.5MB/s|GPT⁺|YT-GB|NF|60%"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 151.244.213.9
+      type: ss
+    - name: "\U0001F1EE\U0001F1F1IL_1|1.5MB/s|GPT⁺|YT-US|D+|1%"
+      port: 443
+      server: 62.90.77.30
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1EC\U0001F1E7GB_5|1.5MB/s|GPT⁺|NF|84%"
+      network: tcp
+      port: 1270
+      server: 38.114.120.97
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      xudp: true
+    - name: "\U0001F1EF\U0001F1F5JP_2|1.8MB/s|GPT|YT-RU|NF"
+      password: J5rM2xL9
+      port: 42000
+      server: 103.248.150.238
+      type: socks5
+      username: tB4vN7qP
+    - name: ❓Other_2|2.7MB/s|GPT
+      password: 480w0Yy4
+      port: 62000
+      server: 221.133.22.195
+      type: socks5
+      username: KUs4xRXd
+    - name: ❓Other_3|2.7MB/s|GPT⁺
+      password: 480w0Yy4
+      port: 62000
+      server: 221.133.22.51
+      type: socks5
+      username: KUs4xRXd
+    - name: "\U0001F1E9\U0001F1EADE_8|1.9MB/s|GPT⁺|YT-CN|NF|25%"
+      password: None
+      port: 9002
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_9|1.9MB/s|GPT⁺|YT-CN|NF|25%"
+      port: 9002
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_10|1.1MB/s|GPT⁺|YT-CN|NF|40%"
+      port: 9002
+      server: 158.173.154.2
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_11|1.7MB/s|GPT⁺|NF|D+|21%"
+      port: 443
+      server: 213.109.163.119
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1F2\U0001F1FDMX_1|2.2MB/s|GPT⁺|NF|60%"
+      port: 1270
+      server: 151.242.20.26
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1E9\U0001F1EADE_12|1.0MB/s|GPT⁺|YT-CN|D+|0%"
+      port: 443
+      server: 193.233.75.115
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_12|1.2MB/s|GPT⁺|NF|60%"
+      password: None
+      port: 9002
+      server: 84.17.47.149
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_13|1.4MB/s|GPT⁺|NF|50%"
+      password: None
+      port: 9002
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_14|1.7MB/s|GPT⁺|NF|60%"
+      password: "null"
+      port: 9002
+      server: 84.17.47.150
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_15|2.1MB/s|GPT⁺|NF|60%"
+      port: 9002
+      server: 84.17.47.147
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_16|1.4MB/s|GPT⁺|NF|60%"
+      port: 9002
+      server: 84.17.47.150
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7BR_2|1.3MB/s|GPT⁺|YT-GB|60%"
+      port: 1270
+      server: 151.244.213.62
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1F7\U0001F1F4RO_3|1.9MB/s|GPT⁺|NF|50%"
+      password: "null"
+      port: 9002
+      server: 193.176.84.19
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_4|2.8MB/s|GPT
+      password: ZWCdC3C1
+      port: 42000
+      server: 103.248.150.166
+      type: socks5
+      username: x0dM1dTw
+    - name: ❓Other_5|1.8MB/s|GPT⁺
+      password: EGJDy5Kg
+      port: 42000
+      server: 103.248.150.66
+      type: socks5
+      udp: true
+      username: paZFN3JA
+      x-toolall-mihomo: true
+    - name: ❓Other_6|1.9MB/s|GPT⁺
+      password: APJ7RmY9
+      port: 62000
+      server: 202.155.99.119
+      type: socks5
+      username: gebHTLF6
+    - name: ❓Other_7|2.3MB/s|GPT⁺
+      password: zku3Z7LD
+      port: 42000
+      server: 151.246.90.253
+      type: socks5
+      username: q0LB0jjF
+    - name: ❓Other_8|1.6MB/s|GPT
+      password: YlRoWvE0dL_cUqS94wPeKnA4
+      port: 62000
+      server: 87.84.49.245
+      type: socks5
+      username: ks878449260d
+    - name: "\U0001F1F7\U0001F1F4RO_4|1.8MB/s|GPT⁺|NF|50%"
+      password: "null"
+      port: 9002
+      server: 193.176.84.36
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_9|2.3MB/s|GPT⁺
+      password: VvUAFi2E
+      port: 62000
+      server: 72.57.228.87
+      skip-cert-verify: true
+      type: socks5
+      udp: true
+      username: UBXich0K
+    - name: ❓Other_10|1.9MB/s|GPT⁺
+      password: EGJDy5Kg
+      port: 42000
+      server: 103.248.150.50
+      skip-cert-verify: true
+      type: socks5
+      udp: true
+      username: paZFN3JA
+    - name: "\U0001F1F7\U0001F1F4RO_5|1.1MB/s|GPT⁺|NF|50%"
+      port: 9002
+      server: 193.176.84.40
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F7\U0001F1F4RO_6|2.2MB/s|GPT⁺|NF|50%"
+      port: 9002
+      server: 193.176.84.23
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F8\U0001F1ECSG_3|1.1MB/s|GPT⁺|YT-SG|NF|D+|17%"
+      port: 443
+      server: 154.26.138.241
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F8\U0001F1ECSG_4|2.1MB/s|GPT⁺|YT-SG|D+|17%"
+      port: 443
+      server: 154.26.139.23
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F8\U0001F1ECSG_5|1.2MB/s|GPT⁺|YT-SG|D+|17%"
+      port: 443
+      server: 154.26.139.7
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_13|2.1MB/s|GPT⁺|NF|0%"
+      port: 1270
+      server: 64.204.147.53
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "\U0001F1FA\U0001F1F8US_30|1.3MB/s|GPT⁺|YT-US|NF|67%"
+      password: "null"
+      port: 9002
+      server: 138.199.35.211
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1FA\U0001F1F8US_31|1.1MB/s|GPT⁺|NF|56%"
+      password: "null"
+      port: 9002
+      server: 138.199.35.208
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1FA\U0001F1F8US_32|1.1MB/s|GPT⁺|YT-US|NF|90%"
+      port: 9002
+      server: 138.199.35.198
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_33|1.5MB/s|GPT⁺|YT-US|NF|67%"
+      port: 9002
+      server: 138.199.35.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_34|1.3MB/s|GPT⁺|YT-US|NF|86%"
+      port: 9002
+      server: 138.199.35.206
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_35|1.1MB/s|GPT⁺|NF|71%"
+      password: None
+      port: 9002
+      server: 138.199.35.220
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_36|1.6MB/s|GPT⁺|YT-US|NF|56%"
+      port: 9002
+      server: 138.199.35.216
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_37|2.5MB/s|GPT⁺|YT-US|NF|2%"
+      port: 443
+      server: 3.224.225.34
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_38|1.1MB/s|GPT⁺|YT-US|NF|71%"
+      password: None
+      port: 9002
+      server: 138.199.35.213
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_39|1.1MB/s|GPT⁺|YT-US|NF|67%"
+      password: None
+      port: 9002
+      server: 138.199.35.211
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1E9\U0001F1EADE_14|3.5MB/s|GPT⁺|YT-DE|NF|D+|21%"
+      password: f50c6965-df53-46fb-8015-bb7633af6835
+      port: 57733
+      server: 45.132.245.195
+      skip-cert-verify: true
+      sni: qq.edgeo.site
+      type: hysteria2
+      x-toolall-mihomo: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_11|2.3MB/s|GPT⁺|NF|D+|0%"
+      name: "\U0001F1E9\U0001F1EADE_15|2.3MB/s|GPT⁺|NF|D+|0%"
       network: ws
       port: 443
       server: 130.17.13.115
@@ -388,197 +1018,483 @@ proxies:
         headers:
             Host: app-base-njw3ky.pages.dev
         path: /ws?ip=130.17.13.115:443
-    - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_1|8.3MB/s|YT-HK|NF|D+|0%"
-      password: f3153267-c42e-44fc-ae94-b625701af006
-      port: 35754
-      server: 177.2.20.245
-      skip-cert-verify: true
-      sni: www.lamer.com
-      type: anytls
-      udp: true
-    - client-fingerprint: random
-      name: "\U0001F1F0\U0001F1F7KR_1|9.2MB/s|GPT⁺|YT-CN|NF|D+|0%"
-      password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-      port: 36779
-      server: 177.2.20.245
-      skip-cert-verify: true
-      sni: www.lamer.com
-      type: anytls
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_6|1.9MB/s|GPT⁺|NF|50%"
-      password: None
-      port: 9002
-      server: 84.17.47.123
+    - name: "\U0001F1E7\U0001F1EABE_1|2.5MB/s|GPT⁺|NF|24%"
+      port: 443
+      server: 146.70.123.98
       skip-cert-verify: true
       tls: true
       type: http
       udp: true
       x-toolall-mihomo: true
-    - name: "\U0001F1F7\U0001F1F4RO_1|1.1MB/s|GPT⁺|NF|50%"
-      port: 9002
-      server: 193.176.84.39
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1F7\U0001F1F4RO_2|2.0MB/s|GPT⁺|NF|50%"
-      password: None
-      port: 9002
-      server: 193.176.84.24
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_17|1.8MB/s|GPT⁺|YT-US|NF|64%"
-      port: 9002
-      server: 138.199.35.209
-      skip-cert-verify: true
-      tls: true
-      type: http
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_18|1.5MB/s|GPT⁺|YT-US|NF|1%"
+      name: "\U0001F1E9\U0001F1EADE_16|1.3MB/s|GPT⁺|NF|D+|21%"
       network: tcp
-      port: 443
+      port: 31012
       reality-opts:
-        public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-        short-id: 757dc37bbfc27a79
-      server: 137.175.6.35
-      servername: www.apple.com
-      skip-cert-verify: true
-      tfo: false
+        public-key: 0gn5xUYhgS8PJZGSuJDhT3jNchLO4d0HN0a3r3mXEXw
+        short-id: 73c3c657
+      server: 45.132.245.195
+      servername: apple.com
       tls: true
       type: vless
-      udp: true
-      uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
-    - name: "\U0001F1F9\U0001F1FCTW_1|4.6MB/s|GPT⁺|YT-TW|D+|0%"
-      password: exaxgqkKkd0TAMrCxeonWg==
-      port: 1443
-      server: twmoon1-cdn-route.couldflare-cdn.com
-      tls: true
-      type: http
-      username: mrwdfNTD8M79LCukCieldrqZWqs=
-    - client-fingerprint: chrome
-      grpc-opts:
-        grpc-service-name: 929bd1552ca3
-      name: "\U0001F1F3\U0001F1F1NL_7|1.3MB/s|GPT⁺|YT-RU|D+|0%"
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-        short-id: fc8e5fe34703dbb7
-      server: 164.5.225.144
-      servername: a5f590g.nl9.hopnode.icu
-      tls: true
-      type: vless
-      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+      uuid: f50c6965-df53-46fb-8015-bb7633af6835
       x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_19|1.1MB/s|GPT⁺|71%"
+    - cipher: chacha20-ietf-poly1305
+      name: "\U0001F1F7\U0001F1FARU_1|1.7MB/s|14%"
+      password: wVLeGJNfDXwqQflLCSryq2
+      port: 41697
+      server: 31.77.143.194
+      type: ss
+    - name: "\U0001F1FA\U0001F1F8US_40|1.8MB/s|GPT⁺|YT-US|NF|78%"
+      password: "null"
       port: 9002
-      server: 138.199.35.220
+      server: 138.199.35.199
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+      x-toolall-mihomo: true
+    - name: "\U0001F1FA\U0001F1F8US_41|2.0MB/s|GPT⁺|YT-US|NF|50%"
+      password: "null"
+      port: 9002
+      server: 138.199.35.202
+      skip-cert-verify: true
+      sni: 138.199.35.202
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+      x-toolall-mihomo: true
+    - name: "\U0001F1F7\U0001F1F4RO_7|1.5MB/s|GPT⁺|50%"
+      port: 9002
+      server: 193.176.84.34
+      skip-cert-verify: true
+      tls: true
+      type: http
+    - name: "\U0001F1E8\U0001F1FFCZ_1|1.1MB/s|GPT⁺|NF|46%"
+      password: None
+      port: 9443
+      server: 152.233.16.174
       skip-cert-verify: true
       tls: true
       type: http
       udp: true
       x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_20|1.6MB/s|GPT⁺|YT-US|NF|46%"
-      password: ""
-      port: 443
-      server: 149.88.21.129
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1EE\U0001F1E9ID_1|2.6MB/s|GPT⁺|YT-GB|D+|0%"
-      password: APJ7RmY9
-      port: 62000
-      server: 202.155.99.119
-      type: socks5
-      username: gebHTLF6
-    - name: ❓Other_1|2.4MB/s|GPT⁺
-      password: zku3Z7LD
-      port: 42000
-      server: 151.246.90.253
-      type: socks5
-      username: q0LB0jjF
-    - name: ❓Other_2|1.9MB/s
-      password: 480w0Yy4
-      port: 62000
-      server: 221.133.22.51
-      type: socks5
-      username: KUs4xRXd
-    - name: "\U0001F1F9\U0001F1EDTH_1|1.4MB/s|GPT⁺|YT-US|0%"
-      password: wJEDdr08
-      port: 42000
-      server: 102.129.139.224
-      type: socks5
-      username: 6ymFhLgB
-    - name: "\U0001F1ED\U0001F1F0HK_2|1.1MB/s|GPT⁺|D+|0%"
-      password: pLBgZ2mOWDopvTI6CUWu5ZkI
-      port: 31003
-      server: 2.26.204.46
-      type: socks5
-      username: socks
-    - name: "\U0001F1F5\U0001F1F9PT_1|1.3MB/s|GPT⁺|NF|46%"
-      port: 443
-      server: 149.22.86.14
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - auth: 21a94b87-449a-4542-8537-af5f97599d5b
-      name: "\U0001F1EF\U0001F1F5JP_1|1.4MB/s|GPT⁺|YT-JP|NF|17%"
-      password: 21a94b87-449a-4542-8537-af5f97599d5b
-      port: 33000
-      ports: 33000-39000
-      server: hy2.kipfel.dev
-      skip-cert-verify: true
-      sni: hy2.kipfel.dev
-      type: hysteria2
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_21|1.2MB/s|GPT⁺|YT-US|NF|38%"
-      password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-      port: 443
-      server: us010.fjolskylduoryggisverndar.com
-      skip-cert-verify: true
-      type: anytls
-      udp: true
-    - name: "\U0001F1EB\U0001F1F7FR_3|1.4MB/s|GPT⁺|YT-US|NF|D+|29%"
-      password: dongtaiwang.com
-      port: 45550
-      server: ip5.934618.xyz
-      skip-cert-verify: true
-      sni: ip5.934618.xyz
-      type: anytls
-      udp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_22|1.7MB/s|GPT⁺|NF|D+|41%"
-      port: 1270
-      server: 188.208.48.17
-      servername: xmfhlpy.com
+      name: "\U0001F1F0\U0001F1FFKZ_1|1.2MB/s|GPT⁺|YT-KZ|0%"
+      network: ws
+      port: 443
+      server: 89.44.193.52
+      servername: zhongya.glnyhlgc.com
       skip-cert-verify: true
       tls: true
       type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_12|1.2MB/s|GPT⁺|NF|0%"
-      port: 11371
-      server: 64.204.147.69
-      servername: xmfhlpy.com
+      uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+      ws-opts:
+        path: /7788/secret
+    - name: "\U0001F1F3\U0001F1F1NL_17|1.6MB/s|GPT⁺|100%"
+      password: e4b72b531a2d10900519
+      port: 443
+      server: 82.196.9.7
       skip-cert-verify: true
+      sni: 52c40907.acsnet.co
       tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      type: http
+      username: testuser1
     - alpn:
         - http/1.1
       client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_13|2.5MB/s|GPT⁺|YT-CN|NF|D+|30%"
+      name: "\U0001F1E9\U0001F1EADE_17|2.5MB/s|GPT⁺|NF|D+|4%"
+      network: ws
+      password: vP!XvZBNdw.e*ddSgmH!
+      port: 2096
+      server: 188.114.96.3
+      servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+      skip-cert-verify: false
+      sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+      tls: true
+      type: trojan
+      udp: true
+      ws-opts:
+        path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+    - name: "\U0001F1F9\U0001F1EDTH_3|1.2MB/s|GPT⁺|0%"
+      password: wJEDdr08
+      port: 42000
+      server: 102.129.139.97
+      type: socks5
+      username: 6ymFhLgB
+    - alpn:
+        - http/1.1
+      name: "\U0001F1E9\U0001F1EADE_18|2.9MB/s|GPT⁺|NF|D+|6%"
+      network: ws
+      password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+      port: 2053
+      server: 159.69.25.32
+      skip-cert-verify: true
+      sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+      type: trojan
+      ws-opts:
+        headers:
+            Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+        path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_19|1.1MB/s|GPT⁺|NF|19%"
+      port: 1270
+      server: 64.204.147.251
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - cipher: aes-256-gcm
+      name: "\U0001F1E7\U0001F1F7BR_3|1.7MB/s|GPT⁺|YT-GB|NF|60%"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 151.244.213.54
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_20|2.5MB/s|GPT⁺|NF|6%"
+      network: tcp
+      port: 443
+      server: yjs5pg9hf929.dop16.com
+      servername: yjs5pg9hf929.dop16.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
+    - cipher: aes-256-gcm
+      name: "\U0001F1EC\U0001F1E7GB_6|2.5MB/s|GPT⁺|NF|84%"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 38.114.120.97
+      type: ss
+      udp: true
+    - client-fingerprint: firefox
+      name: "\U0001F1E8\U0001F1EDCH_1|1.7MB/s|GPT⁺|YT-RU|NF|D+|0%"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+        short-id: 8e80a263986b5eac
+      server: db66aft.ch1.h1clayd.click
+      servername: db66aft.ch1.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    - name: ❓Other_11|2.2MB/s|GPT⁺
+      password: VAwyJQX0iKMJiyCw5UVK9wGH
+      port: 42000
+      server: 103.14.164.126
+      type: socks5
+      username: route164JIa2CBPxfy
+    - name: ❓Other_12|1.1MB/s|GPT
+      password: KzL82W3E
+      port: 62000
+      server: 198.87.102.86
+      type: socks5
+      username: Q7rN4d2S
+    - name: ❓Other_13|3.0MB/s|GPT
+      port: 1005
+      server: 57.128.231.218
+      skip-cert-verify: false
+      type: socks5
+    - client-fingerprint: edge
+      name: "\U0001F1FA\U0001F1F8US_42|1.2MB/s|GPT⁺|YT-CN|NF|D+|7%"
+      network: ws
+      packet-encoding: xudp
+      port: 2087
+      server: 104.17.165.248
+      servername: vp21.cc.cd
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+      ws-opts:
+        headers:
+            Host: vp21.cc.cd
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.7 (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
+        path: /
+      xudp: true
+    - name: "\U0001F1E9\U0001F1EADE_21|1.1MB/s|GPT⁺|YT-CN|NF|100%"
+      password: "null"
+      port: 9002
+      server: 158.173.154.5
+      skip-cert-verify: true
+      sni: 158.173.154.5
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1FA\U0001F1F8US_43|2.1MB/s|GPT"
+      password: 75bPoRcB
+      port: 62000
+      server: 216.132.114.27
+      skip-cert-verify: true
+      type: socks5
+      udp: true
+      username: JzufiJ62
+    - name: "\U0001F1F3\U0001F1F1NL_18|1.7MB/s|GPT⁺|NF|D+|30%"
+      password: "null"
+      port: 9002
+      server: 84.17.47.124
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1EB\U0001F1F7FR_4|1.1MB/s|GPT⁺|D+|46%"
+      port: 443
+      server: 149.102.245.65
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_19|1.5MB/s|GPT⁺|YT-US|NF|0%"
+      port: 9443
+      server: 161.129.60.66
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_22|1.4MB/s|GPT⁺|NF|7%"
+      password: "null"
+      port: 443
+      server: 159.69.94.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_8|2.2MB/s|GPT⁺|NF|50%"
+      port: 9002
+      server: 193.176.84.21
+      skip-cert-verify: true
+      sni: www.bing.com
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F8\U0001F1EASE_1|1.8MB/s|GPT⁺|55%"
+      port: 443
+      server: 146.70.242.130
+      skip-cert-verify: true
+      sni: 146.70.242.130
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_20|2.5MB/s|GPT⁺|NF|52%"
+      port: 9443
+      server: 149.36.51.161
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_14|2.0MB/s|GPT
+      password: wj2sNvDu
+      port: 62000
+      server: 45.201.36.125
+      type: socks5
+      udp: true
+      username: y2stTQnf
+    - name: "\U0001F1E9\U0001F1EADE_23|3.0MB/s|GPT⁺|YT-CN|NF|25%"
+      password: "null"
+      port: 9002
+      server: 158.173.154.4
+      skip-cert-verify: true
+      sni: 158.173.154.4
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1E8\U0001F1E6CA_2|2.0MB/s|GPT⁺|YT-US|NF|0%"
+      port: 9443
+      server: 149.57.28.9
+      skip-cert-verify: true
+      sni: 149.57.28.9
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_24|1.2MB/s|GPT⁺|NF|D+|0%"
+      network: tcp
+      password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+      port: 20003
+      server: sclass-c2.catcat321.com
+      servername: hk.catxstar.com
+      skip-cert-verify: false
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1F9\U0001F1EDTH_4|1.0MB/s|GPT|D+|0%"
+      password: -D3s0GRfhYcd9Z4vaBy04ina
+      port: 62000
+      server: 87.83.236.228
+      type: socks5
+      udp: true
+      username: ks8783236c597
+    - client-fingerprint: chrome
+      name: "\U0001F1F3\U0001F1F1NL_21|1.4MB/s|GPT⁺|NF|D+|11%"
+      network: ws
+      packet-encoding: xudp
+      port: 443
+      server: 107.189.22.25
+      servername: app-base-njw3ky.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+      ws-opts:
+        headers:
+            Host: app-base-njw3ky.pages.dev
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4 (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
+        path: /ws?ip=107.189.22.25:443fp=chrome
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: ❓Other_15|3.1MB/s|NF|D+
+      network: ws
+      packet-encoding: xudp
+      port: 443
+      server: 172.67.141.182
+      servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
+      ws-opts:
+        headers:
+            Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
+        path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+      xudp: true
+    - name: ❓Other_16|2.5MB/s|GPT
+      password: YlRoWvE0dL_cUqS94wPeKnA4
+      port: 62000
+      server: 87.84.49.206
+      type: socks5
+      udp: true
+      username: ks878449260d
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_25|2.7MB/s|GPT⁺|NF|0%"
+      password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+      port: "443"
+      server: 51.44.16.223
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1E9\U0001F1EADE_26|1.1MB/s|GPT"
+      network: ws
+      packet-encoding: xudp
+      port: 2053
+      server: 172.66.214.107
+      servername: dfdgxdf.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+      ws-opts:
+        headers:
+            Host: dfdgxdf.pages.dev
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.7 (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
+        path: /
+      xudp: true
+    - name: ❓Other_17|1.4MB/s|GPT
+      password: 7b2958
+      port: 42000
+      server: 103.13.213.185
+      type: socks5
+      udp: true
+      username: usercd7b
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_22|2.1MB/s|GPT⁺|YT-RU|NF"
+      network: ws
+      port: "10443"
+      server: 217.16.29.65
+      servername: web.max.vapery.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc
+      ws-opts:
+        headers:
+            Host: web.max.vapery.ru
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0; MYA-L22 Build/HUAWEIMYA-L22) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /mediansk
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      http-opts:
+        headers: {}
+        path:
+            - /
+      name: "\U0001F1E9\U0001F1EADE_27|3.2MB/s|GPT⁺|NF|7%"
+      network: tcp
+      port: "8080"
+      reality-opts:
+        public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+        short-id: eb11f7630faaaf60
+      server: fdn7.code-academy.ir
+      servername: tgju.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      http-opts:
+        headers: {}
+        path:
+            - /
+      name: "\U0001F1F9\U0001F1F7TR_1|1.4MB/s|GPT⁺|YT-US|NF|40%"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
+        short-id: 9ed2fa
+      server: trn33.mobileemdad.top
+      servername: delivery.mp.microsoft.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      http-opts:
+        headers: {}
+        path:
+            - /
+      name: "\U0001F1EB\U0001F1EEFI_1|2.3MB/s|GPT⁺|NF|7%"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+        short-id: eb11f7630faaaf60
+      server: ona.cryo-networks.com
+      servername: graphs.4cdn.de
+      tls: true
+      type: vless
+      udp: true
+      uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
+      xudp: true
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      name: "\U0001F1E9\U0001F1EADE_28|1.1MB/s|GPT⁺|YT-CN|NF|D+|4%"
       network: ws
       password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
       port: "8443"
@@ -589,37 +1505,87 @@ proxies:
       udp: true
       ws-opts:
         headers:
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
         path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1ED\U0001F1F0HK_3|2.5MB/s|YT-US|NF|0%"
-      obfs: ""
-      obfs-password: ""
-      password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-      port: "8443"
-      server: 204.115.18.151
-      skip-cert-verify: false
-      sni: hk01.static-s3.org
-      type: hysteria2
-      up: ""
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1F8\U0001F1EASE_1|3.7MB/s|GPT⁺|YT-RU|NF|D+|0%"
-      obfs: ""
-      obfs-password: ""
-      password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-      port: "8443"
-      server: 187.54.13.69
-      skip-cert-verify: false
-      sni: se02.static-s3.org
-      type: hysteria2
-      up: ""
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_44|2.5MB/s|GPT⁺|YT-US|NF|D+|7%"
+      network: ws
+      port: "443"
+      server: 103.11.76.45
+      servername: v9-eim.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+      ws-opts:
+        headers:
+            Host: v9-eim.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+        path: /
+      xudp: true
+    - name: ❓Other_18|1.2MB/s|GPT
+      password: ""
+      port: "44499"
+      server: 45.61.188.134
+      skip-cert-verify: true
+      type: socks5
+      username: ""
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_45|2.5MB/s|GPT⁺|YT-US|NF|D+|7%"
+      network: ws
+      port: "2053"
+      server: 172.66.1.12
+      servername: vp21.cc.cd
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+      ws-opts:
+        headers:
+            Host: vp21.cc.cd
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+        path: /
+      xudp: true
+    - alpn:
+        - http/1.1
+      client-fingerprint: unsafe
+      encryption: none
+      name: "\U0001F1F9\U0001F1F7TR_2|2.1MB/s|GPT⁺|NF|D+|0%"
+      network: ws
+      port: "443"
+      server: 104.21.33.59
+      servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 433740ea-3d53-43bf-8887-a90af78ae753
+      ws-opts:
+        headers:
+            Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
+        path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
+      xudp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_46|2.3MB/s|GPT⁺|YT-US|NF|D+|7%"
+      network: ws
+      port: "443"
+      server: 66.154.108.187
+      servername: v5-4b5.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+      ws-opts:
+        headers:
+            Host: v5-4b5.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+        path: /
+      xudp: true
     - client-fingerprint: qq
       encryption: none
       grpc-opts:
         grpc-service-name: c8x3crmft37rre36
-      name: "\U0001F1F3\U0001F1F1NL_8|4.6MB/s|GPT⁺|YT-RU|NF|0%"
+      name: "\U0001F1F3\U0001F1F1NL_23|3.9MB/s|GPT⁺|YT-RU|NF|0%"
       network: grpc
       port: "443"
       server: 187.55.160.118
@@ -629,41 +1595,10 @@ proxies:
       udp: true
       uuid: 03d92e9d-fded-4cde-85a8-619bec6cfe1c
       xudp: true
-    - encryption: none
-      name: "\U0001F1E6\U0001F1FAAU_1|1.2MB/s|GPT|D+|45%"
-      network: ws
-      port: "80"
-      server: 188.114.97.6
-      type: vless
-      udp: true
-      uuid: 6faeb6a0-5055-4e4b-8fb1-ffd77e57aefa
-      ws-opts:
-        headers:
-            Host: somersby.pt.r3xxe.eu.cc
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /au-do
-      xudp: true
-    - name: "\U0001F1E9\U0001F1EADE_14|2.4MB/s|GPT⁺|YT-CN|NF|25%"
-      password: "null"
-      port: 9002
-      server: 158.173.154.4
+    - name: "\U0001F1F2\U0001F1FDMX_2|2.0MB/s|GPT|YT-US|0%"
+      password: sZnD8GTz
+      port: "42000"
+      server: 144.225.47.158
       skip-cert-verify: true
-      sni: 158.173.154.4
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: ❓Other_3|1.1MB/s|GPT⁺
-      password: fAgE2jqK
-      port: 42000
-      server: 151.246.108.70
       type: socks5
-      udp: true
-      username: h87527jJ
-    - name: ❓Other_4|1.6MB/s|GPT⁺
-      password: fAgE2jqK
-      port: 42000
-      server: 151.246.108.20
-      type: socks5
-      udp: true
-      username: h87527jJ
+      username: DJy1T0dt

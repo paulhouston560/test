@@ -4,36 +4,95 @@ disable-keep-alive: false
 keep-alive-idle: 30
 keep-alive-interval: 15
 proxies:
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_7|570KB/s|YT-US|GPT⁺-US|NF-US
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 23.80.89.75
+  skip-cert-verify: false
+  sni: la7.freeguard.org
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_6|139KB/s|YT-US|GPT⁺-US|NF-US
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 23.82.99.162
+  skip-cert-verify: false
+  sni: dal3.freeguard.org
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_3|776KB/s|YT-US|GPT⁺-US|NF-US
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 209.50.228.248
+  skip-cert-verify: false
+  sni: ma2.freeguard.org
+  type: hysteria2
+  up: ''
 - client-fingerprint: firefox
+  name: 🇮🇱 AetrisVPN-03
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  server: 109.66.98.175
+  servername: 5852aax.pl7.fernpath.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  xhttp-opts:
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+    path: /6f05d6ead046
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪DE_4|530KB/s|YT-US|GPT⁺-DE|NF-DE
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 195.128.101.253
+  skip-cert-verify: false
+  sni: ka2.freeguard.org
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
+  name: 🇫🇮FI_1|172KB/s|GPT⁺-FI|NF-PL
   network: tcp
   port: '443'
   reality-opts:
-    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-    short-id: 8cb4b6e9719e
-  server: 84.32.215.27
-  servername: lt.bvps.cloud
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: eb11f7630faaaf60
+  server: ona.cryo-networks.com
+  servername: graphs.4cdn.de
   tls: true
   type: vless
   udp: true
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  uuid: 2f55499c-2c16-4bd7-b6fb-fa00b4116391
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | VLESS | 007
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.103
-  servername: anytype.io
-  skip-cert-verify: false
-  sni: anytype.io
-  tls: true
-  type: vless
+- cipher: 2022-blake3-chacha20-poly1305
+  name: ❓Other_2|85KB/s|GPT⁺|NF-HU
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: '443'
+  server: 47.254.144.142
+  type: ss
   udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - client-fingerprint: firefox
   name: 🇵🇱PL_3|150KB/s|YT-RU|GPT⁺-PL|NF-PL
   network: xhttp
@@ -52,50 +111,229 @@ proxies:
     path: /6f05d6ead046
   xudp: true
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: ZZ · VLESS · yudou · 1AF7C56A
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: '[free18#121] 🇹🇷_土耳其'
+  network: grpc
   port: 443
   reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.102
-  servername: anytype.io
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  server: c2a3fcg.de27.hopnode.icu
+  servername: c2a3fcg.de27.hopnode.icu
   skip-cert-verify: false
-  sni: anytype.io
+  sni: c2a3fcg.de27.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_1|485KB/s|YT-TW|GPT⁺-TW|NF-HK
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 151.242.189.247
+  skip-cert-verify: false
+  sni: tw2.freeguard.org
+  type: hysteria2
+  up: ''
 - client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
+  name: 🇳🇱NL_6|89KB/s|YT-RU|GPT⁺-NL|NF-NL
   network: tcp
   port: '443'
   reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: 9efb5271d6c5a1c1
-  server: 212.2.34.190
-  servername: 3f5607t.nl16.dunmore.icu
+    public-key: tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM
+    short-id: 1cc933544e5a3344
+  server: 144.31.172.196
+  servername: grafana.wetkiss.ru
   tls: true
   type: vless
   udp: true
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0
   xudp: true
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | VLESS | 002
+  name: 🇪🇸ES_6|756KB/s|YT-RU|GPT-ES|NF-US
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U
+    short-id: 39437118b75c6fdd
+  server: 5889fet.es18.fenwould.pics
+  servername: 5889fet.es18.fenwould.pics
+  tls: true
+  type: vless
+  udp: true
+  uuid: fde98723-3d8f-49f7-a6da-2b78e6b968f2
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_5|530KB/s|YT-US|GPT⁺-US|NF-US
+  obfs: ''
+  obfs-password: ''
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: '2443'
+  server: 15.204.243.106
+  skip-cert-verify: false
+  sni: rs5.freeguard.org
+  type: hysteria2
+  up: ''
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_16|155KB/s|GPT⁺-DE|NF-HU
+  password: I93wFuJExzHqGU4ITlMnP2hBDGdPKfbySEzIc8bW2qY=
+  port: '443'
+  server: 108.130.99.113
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: 🇩🇪DE_4|105KB/s|YT-RU|GPT⁺-DE|NF-DE
   port: 443
   reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.101
-  servername: anytype.io
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  server: c3c488t.de27.hopnode.icu
+  servername: c3c488t.de27.hopnode.icu
   skip-cert-verify: false
-  sni: anytype.io
+  sni: c3c488t.de27.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇳🇱NL_9|174KB/s|YT-US|GPT⁺-NL|NF-NL
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o
+    short-id: bd35a069790bc427
+  server: 66.248.205.34
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97e864de-1ea1-4b12-8196-f9c98c56d2b2
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_2|112KB/s|YT-CN|GPT⁺-US|NF-US
+  network: raw
+  port: '443'
+  reality-opts:
+    public-key: q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U
+    short-id: f26d7bf37d722479
+  server: 140.174.186.5
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 80183e62-bbbf-44bc-bf61-b668f0e4bbb4
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: '20003'
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '-19'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: '443'
+  server: 8.209.110.41
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  server: 82.41.162.158
+  servername: 5852aax.pl7.fernpath.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  xhttp-opts:
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+    path: /6f05d6ead046
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_11|611KB/s|YT-US|GPT⁺-DE|NF-HU
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: '443'
+  server: 18.170.86.246
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_2|370KB/s|YT-RU|GPT⁺-NL|NF-HU
+  network: tcp
+  port: '443'
+  server: app.streamru16.net
+  servername: app.streamru16.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_29|183KB/s|GPT⁺-DE|NF-HU
+  password: Vp28knOf0JJ1T38LJabWHbL6CveFFSH4Gpr37BKQ6UY=
+  port: '443'
+  server: 34.242.119.90
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_3|182KB/s|YT-CN|GPT⁺-US|NF-US
+  network: raw
+  port: '443'
+  reality-opts:
+    public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
+    short-id: f31e089fd01a4285
+  server: 108.181.14.35
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_20|140KB/s|GPT⁺-DE|NF-HU
+  password: 3bsV59QTwZK03Yg+MQ88kUSbDboy2meYEUfcfSprm8g=
+  port: '443'
+  server: 34.251.126.76
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_5a9c2683
+  port: 10002
+  reality-opts:
+    public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
+    short-id: 9c131dce
+  server: 112.121.184.194
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
+  x-toolall-mihomo: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '-04'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: '443'
+  server: 13.38.59.163
+  type: ss
+  udp: true
 - client-fingerprint: safari
   name: 🇳🇱NL_2|142KB/s|GPT⁺-NL|NF-DE
   network: xhttp
@@ -123,70 +361,81 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  server: 82.41.162.158
-  servername: 5852aax.pl7.fernpath.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  xhttp-opts:
-    host: 5852aax.pl7.fernpath.top
-    mode: auto
-    path: /6f05d6ead046
-  xudp: true
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇩🇪DE_16|103KB/s|YT-RU|GPT⁺-DE|NF-DE
-  port: 443
+  name: 🇩🇪DE_10|88KB/s|YT-RU|GPT⁺-DE|NF-DE
+  network: tcp
+  port: '443'
   reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.104
-  servername: anytype.io
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: de-tube-02.wl-hub.stre4m.net
+  servername: mother-earth.fyi
   tls: true
   type: vless
   udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- client-fingerprint: chrome
-  name: 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_10|81KB/s|YT-RU|GPT-NL|NF-US
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: '20003'
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_11|611KB/s|YT-US|GPT⁺-DE|NF-HU
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   port: '443'
-  server: 18.170.86.246
+  reality-opts:
+    public-key: nrVlHzZT1WZ7lS-RWMrWe4jeN-Ysgw_SAc4FaSBbIR4
+    short-id: 0abbcba361e36b47
+  server: netherlands2.tofreedom.ru
+  servername: netherlands2.tofreedom.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29eb7396-5092-5573-8125-5b25ffd99e92
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '-30'
+  password: z+hfnjfouSE80HiVQ5XCnUBO5iGLP2xXhLUlupy8JNE=
+  port: '443'
+  server: 54.246.4.217
   type: ss
   udp: true
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: '[free18#121] 🇹🇷_土耳其'
+    grpc-service-name: f2f5fad2c5c2
+  name: 🇫🇮FI_1|64KB/s|YT-RU|GPT⁺-FI|NF-FI
   network: grpc
   port: 443
   reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  server: c2a3fcg.de27.hopnode.icu
-  servername: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c2a3fcg.de27.hopnode.icu
+    public-key: McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk
+    short-id: 0962c67e1369530c
+  server: 82.41.162.246
+  servername: de09b2g.fi-p2.safetunn.shop
   tls: true
   type: vless
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 6ef0be70-f97a-449e-8172-3e7b81b65747
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_6|331KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
+    short-id: ''
+  server: node-nl.avara.fit
+  servername: node-nl.avara.fit
+  tls: true
+  type: vless
+  udp: true
+  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_28|150KB/s|GPT
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: '443'
+  server: 8.209.115.219
+  type: ss
+  udp: true
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
@@ -211,36 +460,216 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: firefox
-  name: 🇩🇪DE_4|105KB/s|YT-RU|GPT⁺-DE|NF-DE
-  port: 443
+  name: 🇳🇱NL_3|222KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
   reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  server: c3c488t.de27.hopnode.icu
-  servername: c3c488t.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c3c488t.de27.hopnode.icu
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 13.141.51.162
+  servername: 55661dt.nl9.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  xudp: true
 - client-fingerprint: firefox
-  name: 🇮🇱 AetrisVPN-03
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇲🇩MD_1|73KB/s|YT-US|GPT⁺-MD|NF-MD
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+    short-id: ''
+  server: 194.102.105.69
+  servername: md01.importmsk.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇪🇸ES_7|485KB/s|YT-RU|GPT⁺-ES|NF-US
   network: xhttp
   port: '443'
   reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  server: 109.66.98.175
-  servername: 5852aax.pl7.fernpath.top
+    public-key: PVspFW4SjaB0dM4-hsPD3BIJ6_TZwQvfwnqvHGFRKhk
+    short-id: d7b51d7faadd562d
+  server: eaf8a1x.es18.fenwould.pics
+  servername: eaf8a1x.es18.fenwould.pics
   tls: true
   type: vless
   udp: true
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: fde98723-3d8f-49f7-a6da-2b78e6b968f2
   xhttp-opts:
-    host: 5852aax.pl7.fernpath.top
+    host: eaf8a1x.es18.fenwould.pics
     mode: auto
-    path: /6f05d6ead046
+    path: /ff0b947f0b7a
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: qq
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+  name: 🇫🇷FR_1|157KB/s|YT-RU|GPT⁺-FR|NF-FR
+  network: grpc
+  port: '443'
+  server: 222.167.237.12
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇸🇪SE_2|70KB/s|GPT⁺-SE|NF-SE
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 6d0d3ct.se5.h1clayd.shop
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_7|546KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
+    short-id: ''
+  server: 62.83.164.178
+  servername: node-nl.avara.fit
+  tls: true
+  type: vless
+  udp: true
+  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: 9efb5271d6c5a1c1
+  server: 212.2.34.190
+  servername: 3f5607t.nl16.dunmore.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇳🇱 AetrisVPN-08
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+    short-id: 316b961d2852d759
+  server: ba59b8x.nl26.hopnode.icu
+  servername: ba59b8x.nl26.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  xhttp-opts:
+    mode: auto
+    path: /62dd00a41072
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_9|239KB/s|GPT⁺-DE|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+    short-id: ''
+  server: 159.200.231.13
+  servername: de01.importmsk.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇷🇺RU_1|153KB/s|YT-RU|NF-PL
+  network: raw
+  port: '443'
+  reality-opts:
+    public-key: KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0
+    short-id: 0f82658061a2bf47
+  server: e5bbd0t.msk7.quillpoint.pics
+  servername: e5bbd0t.msk7.quillpoint.pics
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f55bff9-a22f-47b3-b278-2c1b68491237
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+    short-id: 8cb4b6e9719e
+  server: 84.32.215.27
+  servername: lt.bvps.cloud
+  tls: true
+  type: vless
+  udp: true
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇳🇱 AetrisVPN-17
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: vGkssYpYMq9-qBr3aHJQZRKz1MSJELZ1lYdOIOQZljY
+    short-id: 9e74b2cf5f5b63fd
+  server: a35dd1t.us14.garnetvale.icu
+  servername: a35dd1t.us14.garnetvale.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: db454a20-48b6-4003-8d7a-9990507a23ec
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇬🇧GB_1|187KB/s|YT-RU|GPT⁺-GB|NF-HU
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+    short-id: ''
+  server: 178.107.58.7
+  servername: gb01.importmsk.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇧🇬BG_1|155KB/s|GPT⁺-BG|NF-PL
+  network: tcp
+  port: '443'
+  server: 103.5.203.67
+  servername: bg.guildharbor.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2cbc2e1-541e-4c10-bb41-16e86189dfb8
   xudp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
@@ -263,160 +692,6 @@ proxies:
   server: 108.129.85.38
   type: ss
   udp: true
-- client-fingerprint: firefox
-  name: 🇷🇺RU_1|153KB/s|YT-RU|NF-PL
-  network: raw
-  port: '443'
-  reality-opts:
-    public-key: KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0
-    short-id: 0f82658061a2bf47
-  server: e5bbd0t.msk7.quillpoint.pics
-  servername: e5bbd0t.msk7.quillpoint.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f55bff9-a22f-47b3-b278-2c1b68491237
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇳🇱NL_7|258KB/s|YT-RU|GPT⁺-NL|NF-DE
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  server: 164.5.225.144
-  servername: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
-- client-fingerprint: firefox
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_5a9c2683
-  port: 10002
-  reality-opts:
-    public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
-    short-id: 9c131dce
-  server: 112.121.184.194
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_9|239KB/s|GPT⁺-DE|NF-DE
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
-    short-id: ''
-  server: 159.200.231.13
-  servername: de01.importmsk.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇳🇱NL_3|222KB/s|YT-RU|GPT⁺-NL|NF-DE
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_9|125KB/s|GPT⁺-DE|NF-DE
-  network: xhttp
-  port: '2087'
-  server: ipviip.kingmna.com
-  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 802a12fe-44f6-450e-91db-c1c796d6550e
-  xhttp-opts:
-    mode: stream-one
-    path: /
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇸🇪SE_2|71KB/s|GPT⁺-SE|NF-SE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 109.66.98.61
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇳🇱 AetrisVPN-17
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: vGkssYpYMq9-qBr3aHJQZRKz1MSJELZ1lYdOIOQZljY
-    short-id: 9e74b2cf5f5b63fd
-  server: a35dd1t.us14.garnetvale.icu
-  servername: a35dd1t.us14.garnetvale.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: db454a20-48b6-4003-8d7a-9990507a23ec
-  xudp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: 🇪🇸ES_1|197KB/s|YT-GB|GPT⁺-ES|NF-US
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  server: 109.66.98.243
-  servername: 23a77bg.es2.marrowby.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6b80449-6d23-40cf-9308-77613f9c765a
-  xudp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_14|222KB/s|YT-US|GPT⁺-DE|NF-HU
-  password: sfwB0h+fFW2W20cmeV6dCkEypKNo/XBhphqw1zaz3iI=
-  port: '443'
-  server: 54.247.229.151
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇳🇱 AetrisVPN-35
-  network: xhttp
-  port: '8443'
-  server: 132.243.221.37
-  servername: nl3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
 - alpn:
   - h2
   - http/1.1
@@ -451,6 +726,209 @@ proxies:
   uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
   xudp: true
 - alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: none
+  name: 🇳🇱NL_6|133KB/s|GPT⁺-DE|NF-NL
+  network: ws
+  port: '443'
+  server: 188.114.97.6
+  servername: lvmmx6mfj114nnzapsf5.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b5c053f4-ac87-482f-97eb-d5dbea8fcc7f
+  ws-opts:
+    headers:
+      Host: lvmmx6mfj114nnzapsf5.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /vl/9rSAfYHUi6B3X5NCODt5v?ed=2560
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: f96e79dee0d2
+  name: 🇩🇪DE_8|116KB/s|YT-RU|GPT⁺-DE|NF-DE
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0
+    short-id: f630e6cd677c0acc
+  server: e62810g.de37.kettlemoor.icu
+  servername: e62810g.de37.kettlemoor.icu
+  tls: true
+  type: vless
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇳🇱NL_12|202KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  server: 212.2.39.52
+  servername: 8d3887t.nl25.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇳🇱NL_7|258KB/s|YT-RU|GPT⁺-NL|NF-DE
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 164.5.225.144
+  servername: 55661dt.nl9.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇸🇪SE_2|71KB/s|GPT⁺-SE|NF-SE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 109.66.98.61
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: 🇪🇸ES_1|197KB/s|YT-GB|GPT⁺-ES|NF-US
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  server: 109.66.98.243
+  servername: 23a77bg.es2.marrowby.pics
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6b80449-6d23-40cf-9308-77613f9c765a
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_14|222KB/s|YT-US|GPT⁺-DE|NF-HU
+  password: sfwB0h+fFW2W20cmeV6dCkEypKNo/XBhphqw1zaz3iI=
+  port: '443'
+  server: 54.247.229.151
+  type: ss
+  udp: true
+- client-fingerprint: random
+  name: 🇺🇳 未知地区 | VLESS | 021
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 153.56.231.178
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | VLESS | 007
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 170.62.194.103
+  servername: anytype.io
+  skip-cert-verify: false
+  sni: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: ZZ · VLESS · yudou · 1AF7C56A
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 170.62.194.102
+  servername: anytype.io
+  skip-cert-verify: false
+  sni: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | VLESS | 002
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 170.62.194.101
+  servername: anytype.io
+  skip-cert-verify: false
+  sni: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_16|103KB/s|YT-RU|GPT⁺-DE|NF-DE
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 170.62.194.104
+  servername: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_9|125KB/s|GPT⁺-DE|NF-DE
+  network: xhttp
+  port: '2087'
+  server: ipviip.kingmna.com
+  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 802a12fe-44f6-450e-91db-c1c796d6550e
+  xhttp-opts:
+    mode: stream-one
+    path: /
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇳🇱 AetrisVPN-35
+  network: xhttp
+  port: '8443'
+  server: 132.243.221.37
+  servername: nl3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+- alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
@@ -467,37 +945,6 @@ proxies:
     host: fi1.relaysurf.icu
     mode: packet-up
     path: /connect
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB_1|187KB/s|YT-RU|GPT⁺-GB|NF-HU
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
-    short-id: ''
-  server: 178.107.58.7
-  servername: gb01.importmsk.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_10|88KB/s|YT-RU|GPT⁺-DE|NF-DE
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: de-tube-02.wl-hub.stre4m.net
-  servername: mother-earth.fyi
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇩🇪 德国 | VLESS | 010
@@ -528,18 +975,6 @@ proxies:
     host: de1.relaysurf.icu
     mode: packet-up
     path: /connect
-- client-fingerprint: random
-  name: 🇺🇳 未知地区 | VLESS | 021
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 153.56.231.178
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪DE_19|647KB/s|GPT⁺-DE|NF-HU
   password: jnYngE1ej3+FwCrmoZFQIk73QrpBqhMYgIZVQNDJ4T4=
@@ -591,26 +1026,6 @@ proxies:
   type: vless
   udp: true
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  encryption: none
-  name: 🇳🇱NL_6|133KB/s|GPT⁺-DE|NF-NL
-  network: ws
-  port: '443'
-  server: 188.114.97.6
-  servername: lvmmx6mfj114nnzapsf5.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b5c053f4-ac87-482f-97eb-d5dbea8fcc7f
-  ws-opts:
-    headers:
-      Host: lvmmx6mfj114nnzapsf5.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: /vl/9rSAfYHUi6B3X5NCODt5v?ed=2560
   xudp: true
 - client-fingerprint: chrome
   encryption: none
@@ -697,51 +1112,6 @@ proxies:
   type: hysteria2
   up: ''
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: f96e79dee0d2
-  name: 🇩🇪DE_8|116KB/s|YT-RU|GPT⁺-DE|NF-DE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0
-    short-id: f630e6cd677c0acc
-  server: e62810g.de37.kettlemoor.icu
-  servername: e62810g.de37.kettlemoor.icu
-  tls: true
-  type: vless
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇧🇬BG_1|155KB/s|GPT⁺-BG|NF-PL
-  network: tcp
-  port: '443'
-  server: 103.5.203.67
-  servername: bg.guildharbor.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2cbc2e1-541e-4c10-bb41-16e86189dfb8
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇲🇩MD_1|73KB/s|YT-US|GPT⁺-MD|NF-MD
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-    short-id: ''
-  server: 194.102.105.69
-  servername: md01.importmsk.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
-  xudp: true
-- client-fingerprint: firefox
   name: 🇵🇱 波兰 | VLESS | 002
   network: xhttp
   port: 8443
@@ -822,23 +1192,6 @@ proxies:
   type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 🇳🇱 AetrisVPN-08
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
-  server: ba59b8x.nl26.hopnode.icu
-  servername: ba59b8x.nl26.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xhttp-opts:
-    mode: auto
-    path: /62dd00a41072
-  xudp: true
 - client-fingerprint: firefox
   encryption: none
   name: 🇱🇹LT_1|149KB/s|YT-RU|GPT⁺-LT|NF-LT
@@ -973,21 +1326,6 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇳🇱NL_12|202KB/s|YT-RU|GPT⁺-NL|NF-DE
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  server: 212.2.39.52
-  servername: 8d3887t.nl25.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   xudp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
@@ -1311,39 +1649,6 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /kF81GTyEIKl5kCFh9lbczbn
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇪🇸ES_6|756KB/s|YT-RU|GPT-ES|NF-US
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U
-    short-id: 39437118b75c6fdd
-  server: 5889fet.es18.fenwould.pics
-  servername: 5889fet.es18.fenwould.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: fde98723-3d8f-49f7-a6da-2b78e6b968f2
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇪🇸ES_7|485KB/s|YT-RU|GPT⁺-ES|NF-US
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: PVspFW4SjaB0dM4-hsPD3BIJ6_TZwQvfwnqvHGFRKhk
-    short-id: d7b51d7faadd562d
-  server: eaf8a1x.es18.fenwould.pics
-  servername: eaf8a1x.es18.fenwould.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: fde98723-3d8f-49f7-a6da-2b78e6b968f2
-  xhttp-opts:
-    host: eaf8a1x.es18.fenwould.pics
-    mode: auto
-    path: /ff0b947f0b7a
-  xudp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪DE_4|138KB/s|YT-US|GPT⁺-DE|NF-HU
   password: AWoRbG3RLUIVhZolWhPFFtaeuCR2BBzOmBKMx2+2mnM=
@@ -1823,21 +2128,15 @@ proxy-groups:
   max-failed-times: 1
   expected-status: 204
   proxies:
-  - 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
-  - 🇩🇪 德国 | VLESS | 007
+  - 🇺🇸US_7|570KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇺🇸US_6|139KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇺🇸US_3|776KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇮🇱 AetrisVPN-03
+  - 🇩🇪DE_4|530KB/s|YT-US|GPT⁺-DE|NF-DE
+  - 🇫🇮FI_1|172KB/s|GPT⁺-FI|NF-PL
+  - ❓Other_2|85KB/s|GPT⁺|NF-HU
   - 🇵🇱PL_3|150KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - ZZ · VLESS · yudou · 1AF7C56A
-  - 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
-  - 🇩🇪 德国 | VLESS | 002
-  - 🇳🇱NL_2|142KB/s|GPT⁺-NL|NF-DE
-  - 🇫🇮FI_1|71KB/s|YT-RU|GPT-FI|NF-LV
-  - 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - 🇩🇪DE_16|103KB/s|YT-RU|GPT⁺-DE|NF-DE
-  - 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
-  - 🇩🇪DE_11|611KB/s|YT-US|GPT⁺-DE|NF-HU
   - '[free18#121] 🇹🇷_土耳其'
-  - 🇷🇸RS_1|74KB/s|YT-US|GPT-RS|NF-RS
-  - 🇩🇪DE_9|161KB/s|GPT⁺-DE|NF-HU
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1848,14 +2147,13 @@ proxy-groups:
   max-failed-times: 1
   expected-status: 204
   proxies:
-  - 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
-  - 🇩🇪 德国 | VLESS | 007
-  - 🇫🇮FI_1|71KB/s|YT-RU|GPT-FI|NF-LV
-  - 🇵🇱PL_3|150KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
-  - 🇳🇱NL_2|142KB/s|GPT⁺-NL|NF-DE
-  - 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
+  - 🇺🇸US_7|570KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇺🇸US_6|139KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇩🇪DE_4|530KB/s|YT-US|GPT⁺-DE|NF-DE
+  - ❓Other_2|85KB/s|GPT⁺|NF-HU
+  - 🇺🇸US_3|776KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇮🇱 AetrisVPN-03
+  - 🇫🇮FI_1|172KB/s|GPT⁺-FI|NF-PL
 - name: AI
   type: select
   proxies:
@@ -1880,6 +2178,7 @@ proxy-groups:
 - name: TELEGRAM
   type: select
   proxies:
+  - TG-FAST
   - STABLE
   - AUTO
   - PROXY
@@ -1895,6 +2194,8 @@ proxy-groups:
 - name: RESERVE
   type: select
   proxies:
+  - 🇪🇸ES_6|756KB/s|YT-RU|GPT-ES|NF-US
+  - 🇩🇪DE_16|103KB/s|YT-RU|GPT⁺-DE|NF-DE
   - 🇩🇪DE_27|768KB/s|YT-DE|GPT⁺-DE|NF-DE
   - 🇩🇪DE_19|647KB/s|GPT⁺-DE|NF-HU
   - 🔥Join+Telegram:@Farah_VPN🟣-388
@@ -1903,7 +2204,6 @@ proxy-groups:
   - 🇺🇸US_1|191KB/s|YT-US|GPT⁺-US|NF-US
   - 🇩🇪DE_5|64KB/s|GPT⁺-DE|NF-HU
   - 🇫🇮FI_3|737KB/s|YT-RU|GPT⁺-FI|NF-FI
-  - 🇪🇸ES_6|756KB/s|YT-RU|GPT-ES|NF-US
   - 🇨🇭 瑞士 | CHE-01
   - 🇮🇹IT_8|1.2MB/s|YT-US|GPT⁺-IT|NF-IT
   - 🇮🇹IT_3|877KB/s|YT-RU|GPT⁺-IT|NF-IT
@@ -1920,66 +2220,93 @@ proxy-groups:
   type: select
   proxies:
   - '[free18#121] 🇹🇷_土耳其'
-  - 🇩🇪DE_11|611KB/s|YT-US|GPT⁺-DE|NF-HU
+  - 🇺🇸US_7|570KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇺🇸US_6|139KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇹🇼TW_1|485KB/s|YT-TW|GPT⁺-TW|NF-HK
+  - 🇳🇱NL_6|89KB/s|YT-RU|GPT⁺-NL|NF-NL
+  - 🇺🇸US_3|776KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇺🇸US_5|530KB/s|YT-US|GPT⁺-US|NF-US
+  - 🇩🇪DE_16|155KB/s|GPT⁺-DE|NF-HU
   - 🇩🇪DE_4|105KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇳🇱NL_9|174KB/s|YT-US|GPT⁺-NL|NF-NL
+  - 🇺🇸US_2|112KB/s|YT-CN|GPT⁺-US|NF-US
+  - 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
+  - 🇵🇱PL_3|150KB/s|YT-RU|GPT⁺-PL|NF-PL
   - 🇮🇱 AetrisVPN-03
+  - '-19'
+  - 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
+  - 🇩🇪DE_11|611KB/s|YT-US|GPT⁺-DE|NF-HU
+  - 🇳🇱NL_2|370KB/s|YT-RU|GPT⁺-NL|NF-HU
+  - 🇩🇪DE_29|183KB/s|GPT⁺-DE|NF-HU
+  - 🇺🇸US_3|182KB/s|YT-CN|GPT⁺-US|NF-US
+  - 🇩🇪DE_20|140KB/s|GPT⁺-DE|NF-HU
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_5a9c2683
+  - '-04'
+  - ❓Other_2|85KB/s|GPT⁺|NF-HU
+  - 🇩🇪DE_4|530KB/s|YT-US|GPT⁺-DE|NF-DE
+  - 🇳🇱NL_2|142KB/s|GPT⁺-NL|NF-DE
+  - 🇫🇮FI_1|71KB/s|YT-RU|GPT-FI|NF-LV
+  - 🇩🇪DE_10|88KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇳🇱NL_10|81KB/s|YT-RU|GPT-NL|NF-US
+  - '-30'
+  - 🇫🇮FI_1|64KB/s|YT-RU|GPT⁺-FI|NF-FI
+  - 🇳🇱NL_6|331KB/s|YT-RU|GPT⁺-NL|NF-DE
+  - 🇩🇪DE_28|150KB/s|GPT
+  - 🇷🇸RS_1|74KB/s|YT-US|GPT-RS|NF-RS
+  - 🇩🇪DE_9|161KB/s|GPT⁺-DE|NF-HU
+  - 🇳🇱NL_3|222KB/s|YT-RU|GPT⁺-NL|NF-DE
+  - 🇲🇩MD_1|73KB/s|YT-US|GPT⁺-MD|NF-MD
+  - 🇪🇸ES_7|485KB/s|YT-RU|GPT⁺-ES|NF-US
+  - 🇫🇷FR_1|157KB/s|YT-RU|GPT⁺-FR|NF-FR
+  - 🇸🇪SE_2|70KB/s|GPT⁺-SE|NF-SE
+  - 🇳🇱NL_7|546KB/s|YT-RU|GPT⁺-NL|NF-DE
+  - 🇫🇮FI_1|172KB/s|GPT⁺-FI|NF-PL
+  - 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
+  - 🇳🇱 AetrisVPN-08
+  - 🇩🇪DE_9|239KB/s|GPT⁺-DE|NF-DE
+  - 🇷🇺RU_1|153KB/s|YT-RU|NF-PL
+  - 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
+  - 🇳🇱 AetrisVPN-17
+  - 🇬🇧GB_1|187KB/s|YT-RU|GPT⁺-GB|NF-HU
+  - 🇧🇬BG_1|155KB/s|GPT⁺-BG|NF-PL
   - 🇺🇸US_3|92KB/s|YT-RU|GPT⁺-US|NF-US
   - 🇩🇪DE_3|117KB/s|GPT⁺-DE|NF-HU
-  - 🇷🇺RU_1|153KB/s|YT-RU|NF-PL
+  - 🇵🇱PL_2|66KB/s|GPT⁺-PL|NF-PL
+  - 🇬🇧GB_1|361KB/s|YT-US|GPT⁺-GB|NF-HU
+  - 🇳🇱NL_6|133KB/s|GPT⁺-DE|NF-NL
+  - 🇩🇪DE_8|116KB/s|YT-RU|GPT⁺-DE|NF-DE
+  - 🇳🇱NL_12|202KB/s|YT-RU|GPT⁺-NL|NF-DE
   - 🇳🇱NL_7|258KB/s|YT-RU|GPT⁺-NL|NF-DE
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_5a9c2683
-  - 🇩🇪DE_9|239KB/s|GPT⁺-DE|NF-DE
-  - 🇵🇱PL_3|150KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - 🇳🇱NL_2|142KB/s|GPT⁺-NL|NF-DE
-  - 🇳🇱NL_3|222KB/s|YT-RU|GPT⁺-NL|NF-DE
-  - 🇩🇪DE_9|125KB/s|GPT⁺-DE|NF-DE
-  - 🇩🇪DE_1|108KB/s|YT-US|GPT⁺-DE|NF-HU
   - 🇸🇪SE_2|71KB/s|GPT⁺-SE|NF-SE
-  - 🇳🇱 AetrisVPN-17
   - 🇪🇸ES_1|197KB/s|YT-GB|GPT⁺-ES|NF-US
   - 🇩🇪DE_14|222KB/s|YT-US|GPT⁺-DE|NF-HU
-  - 🇵🇱PL_2|167KB/s|YT-RU|GPT⁺-PL|NF-PL
-  - 🇫🇮FI_1|71KB/s|YT-RU|GPT-FI|NF-LV
-  - 🇳🇱 AetrisVPN-35
-  - 🇵🇱PL_2|66KB/s|GPT⁺-PL|NF-PL
-  - 🇩🇪 德国 | VLESS | 007
-  - 🇬🇧GB_1|361KB/s|YT-US|GPT⁺-GB|NF-HU
-  - 🇫🇮 芬兰 | VLESS | 002
-  - 🇱🇹LT_2|123KB/s|YT-RU|GPT⁺-LT|NF-LV
-  - 🇬🇧GB_1|187KB/s|YT-RU|GPT⁺-GB|NF-HU
-  - 🇩🇪DE_10|88KB/s|YT-RU|GPT⁺-DE|NF-DE
-  - 🇩🇪 德国 | VLESS | 010
-  - 🇩🇪 德国 | VLESS | 002
   - 🇺🇳 未知地区 | VLESS | 021
+  - 🇩🇪 德国 | VLESS | 007
   - ZZ · VLESS · yudou · 1AF7C56A
+  - 🇩🇪 德国 | VLESS | 002
+  - 🇩🇪DE_9|125KB/s|GPT⁺-DE|NF-DE
+  - 🇳🇱 AetrisVPN-35
+  - 🇫🇮 芬兰 | VLESS | 002
+  - 🇩🇪 德国 | VLESS | 010
   - 🇸🇪SE_1|187KB/s|YT-SE|GPT⁺-SE|NF-SE
   - '[freeSub#199] C🟠🇳🇱hos[🤖💬🔮🎮]_dokng.com_3971b810'
   - 🇱🇹LT_1|109KB/s|GPT⁺-LT|NF-LT
-  - 🇳🇱NL_6|133KB/s|GPT⁺-DE|NF-NL
   - 🇸🇬 AetrisVPN-01
   - 🇩🇪DE_17|623KB/s|YT-US|GPT⁺-DE|NF-HU
   - 🇳🇱NL_8|247KB/s|YT-RU|GPT⁺-FR|NF-AT
   - 🇩🇪DE_15|575KB/s|YT-US|GPT⁺-DE|NF-HU
   - 🇩🇪DE_16|179KB/s|YT-US|GPT⁺-DE|NF-DE
   - 🇸🇪SE_2|706KB/s|YT-RU|GPT⁺-SE|NF-SE
-  - 🇩🇪DE_8|116KB/s|YT-RU|GPT⁺-DE|NF-DE
-  - 🇧🇬BG_1|155KB/s|GPT⁺-BG|NF-PL
-  - 🇩🇪DE_9|161KB/s|GPT⁺-DE|NF-HU
-  - 🇲🇩MD_1|73KB/s|YT-US|GPT⁺-MD|NF-MD
-  - 🇷🇸RS_1|74KB/s|YT-US|GPT-RS|NF-RS
-  - 🇳🇱NL_12|91KB/s|YT-RU|GPT⁺-NL|NF-DE
   - 🇵🇱 波兰 | VLESS | 002
   - ❓Other_2|278KB/s|YT-US|GPT⁺-DE|NF-DE
   - 美国_122213774
   - 🇳🇱NL_6|97KB/s|YT-RU|GPT⁺-NL|NF-DE
-  - 🇳🇱 AetrisVPN-08
   - 🇱🇹LT_1|149KB/s|YT-RU|GPT⁺-LT|NF-LT
   - 🇳🇱NL_2|134KB/s|YT-RU|GPT⁺-NL|NF-FR
   - 🇨🇿CZ_1|99KB/s|YT-RU|GPT⁺-CZ|NF-FR
   - 🇳🇱NL_5|106KB/s|YT-EG|GPT⁺-TR|NF-NL
   - ☕️ CNTCafé¹²⁰ • 🇩🇪 Germany
   - 🇹🇷TR_1|68KB/s|YT-TR|GPT⁺-TR|NF-TR
-  - 🇳🇱NL_12|202KB/s|YT-RU|GPT⁺-NL|NF-DE
   - 🇫🇷FR_3|327KB/s|GPT⁺-FR|NF-US
   - 🇳🇱NL_16|108KB/s|YT-RU|GPT-NL|NF-DE
   - 🇩🇪DE_16|186KB/s|YT-RU|GPT⁺-DE|NF-DE
@@ -2002,7 +2329,6 @@ proxy-groups:
   - 🇫🇮FI_1|109KB/s|GPT⁺-FI|NF-PL
   - 🇩🇪DE_19|196KB/s|YT-US|GPT⁺-DE|NF-DE
   - 🇺🇳 未知地区 | VLESS | 039
-  - 🇪🇸ES_7|485KB/s|YT-RU|GPT⁺-ES|NF-US
   - 🇩🇪DE_4|138KB/s|YT-US|GPT⁺-DE|NF-HU
   - 🇩🇪DE_5|124KB/s|YT-US|GPT⁺-DE|NF-HU
   - 🇩🇪DE_7|80KB/s|GPT⁺-DE|NF-HU
@@ -2043,6 +2369,15 @@ proxy-groups:
   lazy: true
   timeout: 10000
   expected-status: 200
+- name: TG-FAST
+  type: fallback
+  proxies:
+  - 🇺🇸US_7|570KB/s|YT-US|GPT⁺-US|NF-US
+  - STABLE
+  url: https://telegram.org/
+  interval: 300
+  lazy: true
+  timeout: 8000
 rule-providers:
   LocalAreaNetwork:
     type: http
